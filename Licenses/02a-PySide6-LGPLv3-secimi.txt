@@ -1,0 +1,10 @@
+PySide6 / Qt: seçilen lisans (LGPLv3)
+PySide6, Qt ve shiboken6 paketlerinin kendi dağıtım kayıtlarında Qt
+ticari lisans metni (Qt-Commercial) de bulunabilir. Bu proje o ticari
+lisansı KULLANMAZ; Qt for Python ve Qt bileşenlerini GNU LGPL sürüm 3
+(LGPL-3.0) seçeneğiyle kullanır. Ugur AI'ın kendi kodu GPL-3.0-or-later
+altındadır.
+- Seçilen lisans: Licenses/LGPL-3.0.txt (ve LGPL-3.0'ın atıf yaptığı
+  Licenses/GPL-3.0.txt). FFmpeg kütüphaneleri için Licenses/LGPL-2.1.txt.
+- Qt Virtual Keyboard GPLv3/ticari lisanslıdır; pakete alınmaz.
+- Kaynak: https://doc.qt.io/qtforpython-6/licenses.html

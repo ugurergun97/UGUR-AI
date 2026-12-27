@@ -1,7 +1,8 @@
 PySide6 / Qt / shiboken6 6.12.1
 Use: QtCore, QtGui, QtWidgets, QtMultimedia, QtMultimediaWidgets, QtPdf,
-QtSvg, QtNetwork, QtOpenGL, QtQml/QtQuick/QtVirtualKeyboard and the
-plugins that enter the package.
+QtSvg, QtNetwork, QtOpenGL, QtQml/QtQuick and the plugins that enter
+the package. Qt Virtual Keyboard is GPLv3/commercial licensed (not LGPL)
+and is not packaged.
 License: This project uses the LGPLv3 option. Qt for Python also offers
 GPL and commercial options.
 Packaging note: 6.12.1. The real version is written to the startup

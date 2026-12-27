@@ -1,0 +1,10 @@
+PySide6 / Qt: license chosen (LGPLv3)
+The distribution records of the PySide6, Qt and shiboken6 packages may
+also contain the Qt commercial license text (Qt-Commercial). This
+project does NOT use that commercial license; it uses Qt for Python and
+the Qt components under the GNU LGPL version 3 (LGPL-3.0) option. Ugur
+AI's own code is under GPL-3.0-or-later.
+- License chosen: Licenses/LGPL-3.0.txt (and Licenses/GPL-3.0.txt, which
+  LGPL-3.0 refers to). For the FFmpeg libraries: Licenses/LGPL-2.1.txt.
+- Qt Virtual Keyboard is GPLv3/commercial licensed; it is not packaged.
+- Source: https://doc.qt.io/qtforpython-6/licenses.html

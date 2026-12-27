@@ -65,12 +65,10 @@ def main():
             shutil.rmtree(path, ignore_errors=True)
 
     cmd = [
-        sys.executable, "-m", "PyInstaller",
-        "--noconfirm", "--clean", "--onefile", "--windowed", "--noupx",
+        sys.executable, "-m", "PyInstaller.utils.cliutils.makespec",
+        "--onefile", "--windowed", "--noupx",
         "--name", NAME,
         "--icon", ICON,
-        "--distpath", os.path.join(ROOT, "dist"),
-        "--workpath", os.path.join(ROOT, "build"),
         "--specpath", os.path.join(ROOT, "build"),
         "--add-data", ICON + ";assets",
         "--add-data", os.path.join(ROOT, "assets", "ugur_ai.png") + ";assets",
@@ -86,8 +84,35 @@ def main():
         cmd += ["--exclude-module", module]
     cmd.append(ENTRY)
 
-    print("PyInstaller çalışıyor...")
+    print("Spec dosyası oluşturuluyor...")
     result = subprocess.run(cmd, cwd=ROOT)
+    if result.returncode != 0:
+        raise SystemExit("Spec üretilemedi (kod %d)" % result.returncode)
+
+    # Qt Virtual Keyboard GPLv3/ticari lisanslıdır (LGPL değil); program
+    # kullanmadığı için pakete girmesin.
+    spec = os.path.join(ROOT, "build", NAME + ".spec")
+    with open(spec, "r", encoding="utf-8") as fh:
+        text = fh.read()
+    marker = "pyz = PYZ("
+    if marker not in text:
+        raise SystemExit("Spec biçimi tanınmadı: PYZ satırı yok")
+    filt = (
+        "_vk = lambda e: 'virtualkeyboard' in (str(e[0]) + str(e[1])).lower()\n"
+        "a.binaries = [e for e in a.binaries if not _vk(e)]\n"
+        "a.datas = [e for e in a.datas if not _vk(e)]\n\n"
+    )
+    text = text.replace(marker, filt + marker, 1)
+    with open(spec, "w", encoding="utf-8") as fh:
+        fh.write(text)
+
+    print("PyInstaller çalışıyor...")
+    result = subprocess.run([
+        sys.executable, "-m", "PyInstaller", "--noconfirm", "--clean",
+        "--distpath", os.path.join(ROOT, "dist"),
+        "--workpath", os.path.join(ROOT, "build", "work"),
+        spec,
+    ], cwd=ROOT)
     if result.returncode != 0:
         raise SystemExit("Derleme başarısız (kod %d)" % result.returncode)
 

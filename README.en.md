@@ -1,7 +1,7 @@
 # Ugur AI
 
 Version: 1.0.0
-Document version: 2026.12.27-3
+Document version: 2026.12.27-4
 
 > Turkish version of this file: `README.md`.
 > The copy in `%APPDATA%\Ugur AI` is refreshed automatically when the

@@ -3,11 +3,11 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """English legal documents and the bilingual copyright notices of Ugur AI.
 
-The Turkish documents live in Mainv5m.py (_legal_* functions). This module
+The Turkish documents live in Ugur AI.py (_legal_* functions). This module
 holds the English counterparts (README, THIRD_PARTY_NOTICES, ASSET_SOURCES,
 Licenses/en/*) plus COPYRIGHT.md (English) and TELIF.tr.md / LISANS.tr.md
 (Turkish). Keep both languages in sync: when a fact changes, change it in
-Mainv5m.py and here, and bump the document version in both.
+Ugur AI.py and here, and bump the document version in both.
 
 Placeholders: __LEGAL_DOCS_VERSION__ is replaced by the caller.
 """
@@ -549,10 +549,8 @@ Components embedded in the portable exe (PyInstaller onefile):
 - The Python 3.12.10 standard library (PSF License)
 - PySide6 / Qt / shiboken6 6.12.1: QtCore, QtGui, QtWidgets,
   QtMultimedia, QtMultimediaWidgets, QtPdf, QtSvg, QtNetwork, QtOpenGL
-  and QtQml/QtQuick/QtVirtualKeyboard (as a dependency of the
-  QtVirtualKeyboard plugin); plugins: platforms, styles, imageformats,
-  iconengines, multimedia, networkinformation, tls, generic,
-  platforminputcontexts; Qt translation files (.qm)
+  and QtQml/QtQuick; plugins: platforms, styles, imageformats,
+  iconengines, multimedia, networkinformation, tls, generic; Qt translation files (.qm)
 - The FFmpeg 9.0.2 libraries that ship with Qt Multimedia: avcodec-63,
   avformat-63, avutil-61 (LGPLv2.1+). swresample-7 and swscale-10 also
   ship with Qt; this list is updated if the package contents change.
@@ -563,8 +561,11 @@ Components embedded in the portable exe (PyInstaller onefile):
 - requests 2.34.2 (Apache-2.0), urllib3 2.8.1 (MIT),
   certifi 2026.11.20 (MPL-2.0), charset-normalizer 3.5.3 (MIT),
   idna 3.22 (BSD 3-Clause)
-- Microsoft Visual C++ runtime DLLs (VCRUNTIME140, MSVCP140) and OpenSSL
-  (libssl-3, libcrypto-3; for the Python ssl module)
+- Microsoft Visual C++ runtime DLLs (VCRUNTIME140, MSVCP140), OpenSSL 3
+  (libssl-3, libcrypto-3; for the Python ssl module; Apache-2.0,
+  Licenses/Apache-2.0.txt) and opengl32sw.dll (Mesa llvmpipe software
+  OpenGL; MIT and Boost Software License 1.0, notice in the Qt
+  third-party list under Licenses/installed-files/Qt-6.12.1)
 
 Not embedded in the package: ffmpeg.exe, LibreOffice, Calibre, 7-Zip,
 Rufus, WinUtil, sqlcipher3/pysqlcipher3, QtWebEngine.
@@ -694,8 +695,9 @@ changes too.
 """,
     "02-PySide6-Qt-shiboken6.txt": r"""PySide6 / Qt / shiboken6 6.12.1
 Use: QtCore, QtGui, QtWidgets, QtMultimedia, QtMultimediaWidgets, QtPdf,
-QtSvg, QtNetwork, QtOpenGL, QtQml/QtQuick/QtVirtualKeyboard and the
-plugins that enter the package.
+QtSvg, QtNetwork, QtOpenGL, QtQml/QtQuick and the plugins that enter
+the package. Qt Virtual Keyboard is GPLv3/commercial licensed (not LGPL)
+and is not packaged.
 License: This project uses the LGPLv3 option. Qt for Python also offers
 GPL and commercial options.
 Packaging note: 6.12.1. The real version is written to the startup
@@ -717,6 +719,17 @@ Distribution note:
   offer.
 - The program's own license text cannot restrict the right to modify the
   LGPL components and the right to reverse engineer for debugging.
+""",
+    "02a-PySide6-LGPLv3-choice.txt": r"""PySide6 / Qt: license chosen (LGPLv3)
+The distribution records of the PySide6, Qt and shiboken6 packages may
+also contain the Qt commercial license text (Qt-Commercial). This
+project does NOT use that commercial license; it uses Qt for Python and
+the Qt components under the GNU LGPL version 3 (LGPL-3.0) option. Ugur
+AI's own code is under GPL-3.0-or-later.
+- License chosen: Licenses/LGPL-3.0.txt (and Licenses/GPL-3.0.txt, which
+  LGPL-3.0 refers to). For the FFmpeg libraries: Licenses/LGPL-2.1.txt.
+- Qt Virtual Keyboard is GPLv3/commercial licensed; it is not packaged.
+- Source: https://doc.qt.io/qtforpython-6/licenses.html
 """,
     "03-Qt-Multimedia-FFmpeg.txt": r"""FFmpeg libraries that ship with Qt Multimedia
 Use: Playback and metadata; avcodec-63.dll, avformat-63.dll,

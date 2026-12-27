@@ -1,6 +1,6 @@
 THIRD_PARTY_NOTICES
 Ugur AI 1.0.0
-Document version: 2026.12.27-3
+Document version: 2026.12.27-4
 
 Turkish version: THIRD_PARTY_NOTICES
 
@@ -305,10 +305,8 @@ Components embedded in the portable exe (PyInstaller onefile):
 - The Python 3.12.10 standard library (PSF License)
 - PySide6 / Qt / shiboken6 6.12.1: QtCore, QtGui, QtWidgets,
   QtMultimedia, QtMultimediaWidgets, QtPdf, QtSvg, QtNetwork, QtOpenGL
-  and QtQml/QtQuick/QtVirtualKeyboard (as a dependency of the
-  QtVirtualKeyboard plugin); plugins: platforms, styles, imageformats,
-  iconengines, multimedia, networkinformation, tls, generic,
-  platforminputcontexts; Qt translation files (.qm)
+  and QtQml/QtQuick; plugins: platforms, styles, imageformats,
+  iconengines, multimedia, networkinformation, tls, generic; Qt translation files (.qm)
 - The FFmpeg 9.0.2 libraries that ship with Qt Multimedia: avcodec-63,
   avformat-63, avutil-61 (LGPLv2.1+). swresample-7 and swscale-10 also
   ship with Qt; this list is updated if the package contents change.
@@ -319,8 +317,11 @@ Components embedded in the portable exe (PyInstaller onefile):
 - requests 2.34.2 (Apache-2.0), urllib3 2.8.1 (MIT),
   certifi 2026.11.20 (MPL-2.0), charset-normalizer 3.5.3 (MIT),
   idna 3.22 (BSD 3-Clause)
-- Microsoft Visual C++ runtime DLLs (VCRUNTIME140, MSVCP140) and OpenSSL
-  (libssl-3, libcrypto-3; for the Python ssl module)
+- Microsoft Visual C++ runtime DLLs (VCRUNTIME140, MSVCP140), OpenSSL 3
+  (libssl-3, libcrypto-3; for the Python ssl module; Apache-2.0,
+  Licenses/Apache-2.0.txt) and opengl32sw.dll (Mesa llvmpipe software
+  OpenGL; MIT and Boost Software License 1.0, notice in the Qt
+  third-party list under Licenses/installed-files/Qt-6.12.1)
 
 Not embedded in the package: ffmpeg.exe, LibreOffice, Calibre, 7-Zip,
 Rufus, WinUtil, sqlcipher3/pysqlcipher3, QtWebEngine.

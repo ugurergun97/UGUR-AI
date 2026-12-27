@@ -1,7 +1,7 @@
 # Lisans (Türkçe bilgi notu)
 
 Ugur AI — Copyright (c) 2026 Uğur ERGÜN
-Belge sürümü 2026.12.27-3
+Belge sürümü 2026.12.27-4
 
 > **Önemli:** Bu dosya yalnızca bilgi içindir ve GPL'nin resmî veya
 > hukuken geçerli bir çevirisi değildir. Geçerli lisans metni, bu depodaki

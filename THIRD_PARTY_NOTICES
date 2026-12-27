@@ -1,6 +1,6 @@
 THIRD_PARTY_NOTICES
 Ugur AI 1.0.0
-Belge sürümü: 2026.12.27-3
+Belge sürümü: 2026.12.27-4
 
 Bu dosya, Ugur AI programının tamamını kapsar: ana ekran ve bütün
 uygulamalar (Telefon, Mesajlar, Mail, Fotoğraflar, Eğlence,
@@ -284,10 +284,8 @@ Portable exe'ye (PyInstaller onefile) gömülen bileşenler:
 - Python 3.12.10 standart kütüphanesi (PSF License)
 - PySide6 / Qt / shiboken6 6.12.1: QtCore, QtGui, QtWidgets,
   QtMultimedia, QtMultimediaWidgets, QtPdf, QtSvg, QtNetwork, QtOpenGL
-  ve QtQml/QtQuick/QtVirtualKeyboard (QtVirtualKeyboard eklentisinin
-  bağımlılığı olarak); eklentiler: platforms, styles, imageformats,
-  iconengines, multimedia, networkinformation, tls, generic,
-  platforminputcontexts; Qt çeviri dosyaları (.qm)
+  ve QtQml/QtQuick; eklentiler: platforms, styles, imageformats,
+  iconengines, multimedia, networkinformation, tls, generic; Qt çeviri dosyaları (.qm)
 - Qt Multimedia ile gelen FFmpeg 9.0.2 kütüphaneleri: avcodec-63,
   avformat-63, avutil-61 (LGPLv2.1+). swresample-7 ve swscale-10 de
   Qt ile gelir; paket içeriği değişirse bu liste güncellenir.
@@ -299,7 +297,10 @@ Portable exe'ye (PyInstaller onefile) gömülen bileşenler:
   certifi 2026.11.20 (MPL-2.0), charset-normalizer 3.5.3 (MIT),
   idna 3.22 (BSD 3-Clause)
 - Microsoft Visual C++ çalışma zamanı DLL'leri (VCRUNTIME140,
-  MSVCP140) ve OpenSSL (libssl-3, libcrypto-3; Python ssl modülü için)
+  MSVCP140), OpenSSL 3 (libssl-3, libcrypto-3; Python ssl modülü için;
+  Apache-2.0, Licenses/Apache-2.0.txt) ve opengl32sw.dll (Mesa llvmpipe
+  yazılımsal OpenGL; MIT ve Boost Software License 1.0, bildirimi
+  Licenses/installed-files/Qt-6.12.1 altındaki Qt üçüncü taraf listesinde)
 
 Pakete gömülmeyenler: ffmpeg.exe, LibreOffice, Calibre, 7-Zip, Rufus,
 WinUtil, sqlcipher3/pysqlcipher3, QtWebEngine.

@@ -1,7 +1,7 @@
 # Ugur AI
 
 Sürüm: 1.0.0
-Belge sürümü: 2026.12.27-3
+Belge sürümü: 2026.12.27-4
 
 > Bu dosya, uygulama açılışında `%APPDATA%\Ugur AI` klasöründe otomatik
 > güncellenir. Kişisel notlarını bu dosyaya yazma; güncelleme üzerine yazar.

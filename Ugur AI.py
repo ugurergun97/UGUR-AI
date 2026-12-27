@@ -1008,7 +1008,7 @@ if _QLocale is not None:
 # ve geçiş animasyonlarındaki kendine özgü farklar korunur.
 # =============================================================================
 
-_LEGAL_DOCS_VERSION = "2026.12.27-3"
+_LEGAL_DOCS_VERSION = "2026.12.27-4"
 _APP_VERSION = "1.0.0"
 _LEGAL_FULL_TEXT_FILES = (
     "GPL-3.0.txt",
@@ -1527,10 +1527,8 @@ Portable exe'ye (PyInstaller onefile) gömülen bileşenler:
 - Python 3.12.10 standart kütüphanesi (PSF License)
 - PySide6 / Qt / shiboken6 6.12.1: QtCore, QtGui, QtWidgets,
   QtMultimedia, QtMultimediaWidgets, QtPdf, QtSvg, QtNetwork, QtOpenGL
-  ve QtQml/QtQuick/QtVirtualKeyboard (QtVirtualKeyboard eklentisinin
-  bağımlılığı olarak); eklentiler: platforms, styles, imageformats,
-  iconengines, multimedia, networkinformation, tls, generic,
-  platforminputcontexts; Qt çeviri dosyaları (.qm)
+  ve QtQml/QtQuick; eklentiler: platforms, styles, imageformats,
+  iconengines, multimedia, networkinformation, tls, generic; Qt çeviri dosyaları (.qm)
 - Qt Multimedia ile gelen FFmpeg 9.0.2 kütüphaneleri: avcodec-63,
   avformat-63, avutil-61 (LGPLv2.1+). swresample-7 ve swscale-10 de
   Qt ile gelir; paket içeriği değişirse bu liste güncellenir.
@@ -1542,7 +1540,10 @@ Portable exe'ye (PyInstaller onefile) gömülen bileşenler:
   certifi 2026.11.20 (MPL-2.0), charset-normalizer 3.5.3 (MIT),
   idna 3.22 (BSD 3-Clause)
 - Microsoft Visual C++ çalışma zamanı DLL'leri (VCRUNTIME140,
-  MSVCP140) ve OpenSSL (libssl-3, libcrypto-3; Python ssl modülü için)
+  MSVCP140), OpenSSL 3 (libssl-3, libcrypto-3; Python ssl modülü için;
+  Apache-2.0, Licenses/Apache-2.0.txt) ve opengl32sw.dll (Mesa llvmpipe
+  yazılımsal OpenGL; MIT ve Boost Software License 1.0, bildirimi
+  Licenses/installed-files/Qt-6.12.1 altındaki Qt üçüncü taraf listesinde)
 
 Pakete gömülmeyenler: ffmpeg.exe, LibreOffice, Calibre, 7-Zip, Rufus,
 WinUtil, sqlcipher3/pysqlcipher3, QtWebEngine.
@@ -1608,7 +1609,8 @@ yazılır; sürüm değişirse bu kayıt da değişir.
         "02-PySide6-Qt-shiboken6.txt": r"""PySide6 / Qt / shiboken6 6.12.1
 Kullanım: QtCore, QtGui, QtWidgets, QtMultimedia,
 QtMultimediaWidgets, QtPdf, QtSvg, QtNetwork, QtOpenGL,
-QtQml/QtQuick/QtVirtualKeyboard ve pakete giren eklentiler.
+QtQml/QtQuick ve pakete giren eklentiler. Qt Virtual Keyboard
+GPLv3/ticari lisanslıdır (LGPL değil) ve pakete alınmaz.
 Lisans: Bu proje LGPLv3 seçeneğini kullanır. Qt for Python ayrıca
 GPL ve ticari seçenekler sunar.
 Paketleme notu: 6.12.1. Gerçek sürüm açılış envanterine yazılır.
@@ -1628,6 +1630,17 @@ Dağıtım notu:
   sayfasında sunulmalı veya yazılı teklifle sağlanmalıdır.
 - Kendi lisans metni, LGPL bileşenlerini değiştirme ve hata ayıklama
   için tersine mühendislik hakkını kısıtlayamaz.
+""",
+        "02a-PySide6-LGPLv3-secimi.txt": r"""PySide6 / Qt: seçilen lisans (LGPLv3)
+PySide6, Qt ve shiboken6 paketlerinin kendi dağıtım kayıtlarında Qt
+ticari lisans metni (Qt-Commercial) de bulunabilir. Bu proje o ticari
+lisansı KULLANMAZ; Qt for Python ve Qt bileşenlerini GNU LGPL sürüm 3
+(LGPL-3.0) seçeneğiyle kullanır. Ugur AI'ın kendi kodu GPL-3.0-or-later
+altındadır.
+- Seçilen lisans: Licenses/LGPL-3.0.txt (ve LGPL-3.0'ın atıf yaptığı
+  Licenses/GPL-3.0.txt). FFmpeg kütüphaneleri için Licenses/LGPL-2.1.txt.
+- Qt Virtual Keyboard GPLv3/ticari lisanslıdır; pakete alınmaz.
+- Kaynak: https://doc.qt.io/qtforpython-6/licenses.html
 """,
         "03-Qt-Multimedia-FFmpeg.txt": r"""Qt Multimedia ile gelen FFmpeg kütüphaneleri
 Kullanım: Oynatma ve metadata; avcodec-63.dll, avformat-63.dll,
@@ -13355,7 +13368,7 @@ class SettingsAppPage(QWidget):
              "• The app contains no embedded stream addresses, ready-made channel lists or list source addresses."),
             ("Kullanılan Bileşenler",
              "• Python 3.12.10: PSF License. Telif ve lisans bildirimi korunur.\n"
-             "• PySide6 / Qt / shiboken6 6.12.1 (QtCore, QtGui, QtWidgets, QtMultimedia, QtMultimediaWidgets, QtPdf, QtSvg, QtNetwork, QtOpenGL, QtQml/QtQuick/QtVirtualKeyboard ve eklentiler): bu proje Qt bileşenlerini LGPLv3 seçeneğiyle kullanır. Programın kendi kodu GPL-3.0-or-later altındadır. LGPLv3, Qt bileşenlerini değiştirme ve değiştirilmiş Qt ile çalıştırma hakkı verir; bunun için kaynak kodu ve build_portable.py ile exe yeniden derlenebilir.\n"
+             "• PySide6 / Qt / shiboken6 6.12.1 (QtCore, QtGui, QtWidgets, QtMultimedia, QtMultimediaWidgets, QtPdf, QtSvg, QtNetwork, QtOpenGL, QtQml/QtQuick ve eklentiler): bu proje Qt bileşenlerini LGPLv3 seçeneğiyle kullanır. Programın kendi kodu GPL-3.0-or-later altındadır. LGPLv3, Qt bileşenlerini değiştirme ve değiştirilmiş Qt ile çalıştırma hakkı verir; bunun için kaynak kodu ve build_portable.py ile exe yeniden derlenebilir.\n"
              "• Qt Multimedia ile gelen FFmpeg 9.0.2 kütüphaneleri (avcodec-63, avformat-63, avutil-61, swresample-7, swscale-10): LGPLv2.1 veya sonrası ve BSD bileşenleri. Tam metin Licenses/LGPL-2.1.txt içindedir.\n"
              "• Pillow 13.0.0: HPND (MIT-CMU) lisansı. Telif bildirimi korunur.\n"
              "• psutil 7.2.2: BSD 3-Clause. Disk ve süreç bilgisi için yedek yol.\n"
@@ -13369,7 +13382,7 @@ class SettingsAppPage(QWidget):
              "• QtPdf; PDFium, Abseil, FreeType gibi üçüncü taraf bileşenler içerir. Qt 6.12 üçüncü taraf bildirimleri Licenses/installed-files/Qt-6.12.1 altındadır.",
              "Components Used",
              "• Python 3.12.10: PSF License. The copyright and license notice is preserved.\n"
-             "• PySide6 / Qt / shiboken6 6.12.1 (QtCore, QtGui, QtWidgets, QtMultimedia, QtMultimediaWidgets, QtPdf, QtSvg, QtNetwork, QtOpenGL, QtQml/QtQuick/QtVirtualKeyboard and plugins): this project uses the Qt components under the LGPLv3 option. The program's own code is under GPL-3.0-or-later. LGPLv3 grants the right to modify the Qt components and to run the program with a modified Qt; for that, the exe can be rebuilt from the source with build_portable.py.\n"
+             "• PySide6 / Qt / shiboken6 6.12.1 (QtCore, QtGui, QtWidgets, QtMultimedia, QtMultimediaWidgets, QtPdf, QtSvg, QtNetwork, QtOpenGL, QtQml/QtQuick and plugins): this project uses the Qt components under the LGPLv3 option. The program's own code is under GPL-3.0-or-later. LGPLv3 grants the right to modify the Qt components and to run the program with a modified Qt; for that, the exe can be rebuilt from the source with build_portable.py.\n"
              "• FFmpeg 9.0.2 libraries that ship with Qt Multimedia (avcodec-63, avformat-63, avutil-61, swresample-7, swscale-10): LGPLv2.1 or later and BSD components. The full text is in Licenses/LGPL-2.1.txt.\n"
              "• Pillow 13.0.0: HPND (MIT-CMU) license. The copyright notice is preserved.\n"
              "• psutil 7.2.2: BSD 3-Clause. A fallback path for disk and process information.\n"
@@ -13385,14 +13398,14 @@ class SettingsAppPage(QWidget):
              "Bu sürüm PySide6/Qt/shiboken6 6.12.1 ve Qt Multimedia ile gelen FFmpeg 9.0.2 kütüphaneleriyle paketlenir; sürüm değişirse bildirimler de güncellenir. Dağıtım tek dosya portable exe'dir (PyInstaller onefile): Python, PySide6/Qt, shiboken6 ve diğer kütüphaneler exe'nin içine gömülüdür, kullanıcı ayrıca kurulum yapmaz. Exe çalışırken Qt DLL ve .pyd dosyalarını geçici bir klasöre açar.\n"
              "• Qt/PySide6/shiboken DLL ve .pyd dosyaları her çalıştırmada yeniden oluşturulan %TEMP% altındaki _MEI klasörüne açılır. UPX ile sıkıştırma, DLL'leri yeniden adlandırma, bütünlük denetimiyle değiştirilmiş Qt'yi reddetme veya imza kilidi yoktur. Değiştirilmiş Qt ile çalıştırmak isteyen kullanıcı, kaynak kodu ve build_portable.py ile exe'yi yeniden derleyebilir.\n"
              "• GitHub deposunda, sürüm sayfasında ve exe'nin içinde THIRD_PARTY_NOTICES ve Licenses klasörü bulunur: GPL-3.0, LGPL-3.0, LGPL-2.1, Apache-2.0 ve MPL-2.0 tam metinleri, paket lisans dosyaları ve Qt 6.12 üçüncü taraf bildirimleri.\n"
-             "• Pakette bulunan Qt modülleri ve eklentiler: QtCore, QtGui, QtWidgets, QtMultimedia, QtMultimediaWidgets, QtPdf, QtSvg, QtNetwork, QtOpenGL, QtQml/QtQuick/QtVirtualKeyboard; platforms, styles, imageformats, iconengines, multimedia, networkinformation, tls, generic ve platforminputcontexts eklentileri. Bildirimler bu gerçek listeye göre düzenlenmiştir.\n"
+             "• Pakette bulunan Qt modülleri ve eklentiler: QtCore, QtGui, QtWidgets, QtMultimedia, QtMultimediaWidgets, QtPdf, QtSvg, QtNetwork, QtOpenGL, QtQml/QtQuick; platforms, styles, imageformats, iconengines, multimedia, networkinformation, tls ve generic eklentileri. Bildirimler bu gerçek listeye göre düzenlenmiştir.\n"
              "• Bu bileşenlerin tam karşılık gelen kaynak kodu (Qt 6.12.1 kaynak arşivi ve Qt'nin kullandığı FFmpeg 9.0.2 kaynağı dahil), ikili paketi dağıtan kişi tarafından aynı sürüm sayfasında sunulmalı veya yazılı teklifle sağlanmalıdır; genel indirme sayfasına bağlantı tek başına yeterli sayılmaz.\n"
              "• Programın lisansı GPL-3.0-or-later'dır; LGPL bileşenlerini değiştirme ve bu değişikliği hata ayıklamak için tersine mühendislik yapma hakkı GPL ve LGPL şartlarıyla korunur.",
              "PySide6 / Qt: Portable Exe and Licenses",
              "This version is packaged with PySide6/Qt/shiboken6 6.12.1 and the FFmpeg 9.0.2 libraries that ship with Qt Multimedia; if versions change, the notices are updated too. Distribution is a single-file portable exe (PyInstaller onefile): Python, PySide6/Qt, shiboken6 and the other libraries are embedded in the exe, so users install nothing. While the exe runs it extracts the Qt DLL and .pyd files to a temporary folder.\n"
              "• Qt/PySide6/shiboken DLL and .pyd files are extracted to a _MEI folder under %TEMP% that is recreated on every run. There is no UPX compression, no renaming DLLs, no rejecting a modified Qt with integrity checks, and no signature lock. To run a modified Qt, the user can rebuild the exe from the source with build_portable.py.\n"
              "• THIRD_PARTY_NOTICES and the Licenses folder are in the GitHub repository, on the release page and inside the exe: the full GPL-3.0, LGPL-3.0, LGPL-2.1, Apache-2.0 and MPL-2.0 texts, the package license files and the Qt 6.12 third-party notices.\n"
-             "• Qt modules and plugins in the package: QtCore, QtGui, QtWidgets, QtMultimedia, QtMultimediaWidgets, QtPdf, QtSvg, QtNetwork, QtOpenGL, QtQml/QtQuick/QtVirtualKeyboard; platforms, styles, imageformats, iconengines, multimedia, networkinformation, tls, generic and platforminputcontexts plugins. The notices are written for this actual list.\n"
+             "• Qt modules and plugins in the package: QtCore, QtGui, QtWidgets, QtMultimedia, QtMultimediaWidgets, QtPdf, QtSvg, QtNetwork, QtOpenGL, QtQml/QtQuick; platforms, styles, imageformats, iconengines, multimedia, networkinformation, tls and generic plugins. The notices are written for this actual list.\n"
              "• The complete corresponding source code of these components (including the Qt 6.12.1 source archive and the FFmpeg 9.0.2 source used by Qt) must be provided by the person distributing the binary package on the same release page or by written offer; linking to a general download page alone is not enough.\n"
              "• The program's license is GPL-3.0-or-later; the right to modify LGPL components and to reverse-engineer for debugging that modification is protected by the GPL and LGPL terms."),
             ("Gömülü Görseller",

@@ -1,6 +1,6 @@
 # ASSET_SOURCES
 
-Document version: 2026.12.27-3
+Document version: 2026.12.27-4
 
 Turkish version: `ASSET_SOURCES.md`
 

@@ -1,7 +1,7 @@
 # Copyright and Credits
 
 Ugur AI
-Version 1.0.0 · Document version 2026.12.27-3
+Version 1.0.0 · Document version 2026.12.27-4
 
 Turkish version: `TELIF.tr.md`
 

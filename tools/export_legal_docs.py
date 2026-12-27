@@ -12,9 +12,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 _spec = importlib.util.spec_from_file_location(
-    "Mainv5m", os.path.join(ROOT, "Ugur AI.py"))
+    "Ugur_AI", os.path.join(ROOT, "Ugur AI.py"))
 m = importlib.util.module_from_spec(_spec)
-sys.modules["Mainv5m"] = m
+sys.modules["Ugur_AI"] = m
 _spec.loader.exec_module(m)
 
 

@@ -1,7 +1,8 @@
 PySide6 / Qt / shiboken6 6.12.1
 Kullanım: QtCore, QtGui, QtWidgets, QtMultimedia,
 QtMultimediaWidgets, QtPdf, QtSvg, QtNetwork, QtOpenGL,
-QtQml/QtQuick/QtVirtualKeyboard ve pakete giren eklentiler.
+QtQml/QtQuick ve pakete giren eklentiler. Qt Virtual Keyboard
+GPLv3/ticari lisanslıdır (LGPL değil) ve pakete alınmaz.
 Lisans: Bu proje LGPLv3 seçeneğini kullanır. Qt for Python ayrıca
 GPL ve ticari seçenekler sunar.
 Paketleme notu: 6.12.1. Gerçek sürüm açılış envanterine yazılır.

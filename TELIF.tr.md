@@ -1,7 +1,7 @@
 # Telif ve Katkılar
 
 Ugur AI
-Sürüm 1.0.0 · Belge sürümü 2026.12.27-3
+Sürüm 1.0.0 · Belge sürümü 2026.12.27-4
 
 İngilizce sürüm: `COPYRIGHT.md`
 

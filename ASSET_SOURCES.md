@@ -1,6 +1,6 @@
 # ASSET_SOURCES
 
-Belge sürümü: 2026.12.27-3
+Belge sürümü: 2026.12.27-4
 
 Bu kayıt, Ugur AI içindeki görsel öğelerin kaynağını gösterir.
 Yeni bir görsel, simge, logo, font veya ses eklenirse kaynağı, yazarı
