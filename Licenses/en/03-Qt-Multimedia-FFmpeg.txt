@@ -1,0 +1,10 @@
+FFmpeg libraries that ship with Qt Multimedia
+Use: Playback and metadata; avcodec-63.dll, avformat-63.dll,
+avutil-61.dll, swresample-7.dll, swscale-10.dll.
+License: LGPLv2.1 or later; may contain BSD components.
+Packaging note: FFmpeg 9.0.2 (n9.0.2), shipped with Qt Multimedia.
+Source: https://ffmpeg.org/legal.html
+Distribution note: The external ffmpeg.exe is not bundled, but the
+libraries that ship with Qt are in the package. The full LGPL-2.1 text
+is in Licenses/LGPL-2.1.txt; the corresponding FFmpeg source code must
+be offered by the distributor. Codec patents are evaluated separately.

@@ -1,0 +1,10 @@
+Rufus 4.9
+Use: Prepare Format USB (writing a bootable USB for a Windows 11 ISO).
+Not bundled; the pinned version is downloaded from the official source
+and is not used if its Authenticode signature (Akeo Consulting) cannot
+be verified.
+License: GNU GPL v3 or later.
+Source: https://github.com/pbatard/rufus
+Distribution note: Rufus is run as a separate program and is not
+distributed with this program. If it is distributed together, the GPL
+terms (including the offer of source code) must be fulfilled separately.

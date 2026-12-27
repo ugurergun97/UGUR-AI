@@ -1,0 +1,11 @@
+keyring 25.7.0 and its dependencies (embedded in the package)
+Use: Storing the mail application password and the encrypted database
+key in Windows Credential Manager. The password is not written to a
+file, to settings or to a log.
+License: MIT.
+Source: https://github.com/jaraco/keyring
+Dependencies: jaraco.classes 3.4.0, jaraco.context 6.1.2,
+jaraco.functools 4.6.0 (MIT) and pywin32-ctypes 0.2.3
+(BSD 3-Clause).
+Distribution note: The license file of every dependency is copied under
+Licenses/installed and its notices are preserved.

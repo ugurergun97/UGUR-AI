@@ -1,0 +1,28 @@
+Converter external tools (not bundled)
+
+FFmpeg program (ffmpeg.exe): Audio/video conversion. The program
+installed by the user is run; the Gyan build installed with winget is
+GPL. FFmpeg in general contains LGPLv2.1+ and optional GPL parts.
+https://ffmpeg.org/legal.html
+
+LibreOffice (soffice): Office documents. MPLv2.
+https://www.libreoffice.org/licenses/
+
+Calibre (ebook-convert): E-book conversion, DRM is not removed. GPLv3.
+https://calibre-ebook.com/about
+
+7-Zip (7z): Writing 7z, opening 7z/rar. LGPL; the RAR extraction code
+is also subject to the unRAR restriction. Creating RAR is allowed only
+with RARLAB software or a license; this program does not create RAR.
+https://www.7-zip.org/license.txt
+
+Common rule: These tools are not distributed with this program. If the
+user wants, they install them on their own computer with winget or
+download them from the official page. Before installation a separate
+approval window showing the tool's license link opens. The
+--accept-package-agreements and --accept-source-agreements flags are
+used only if the user accepts in this window; if not accepted, the
+installation does not start.
+Installation command summary: winget install --id <package id> -e
+IDs: Gyan.FFmpeg, TheDocumentFoundation.LibreOffice,
+calibre.calibre, 7zip.7zip.

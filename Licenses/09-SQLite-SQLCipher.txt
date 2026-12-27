@@ -1,0 +1,13 @@
+SQLite ve SQLCipher
+SQLite kullanımı: Mail yerel önbelleği (Python sqlite3).
+SQLite lisansı: Kamu malı. https://www.sqlite.org/copyright.html
+
+sqlcipher3 0.5.4 / pysqlcipher3 (isteğe bağlı)
+Kullanımı: Şifreli mail veritabanı seçeneği.
+Lisans: Python bağlamaları zlib/libpng; alttaki SQLCipher
+kütüphanesi BSD tarzı lisans, Copyright Zetetic LLC.
+Kaynak: https://github.com/coleifer/sqlcipher3
+https://www.zetetic.net/sqlcipher/
+Dağıtım notu: Paket kurulu değilse program şifresiz depolamaya
+sessizce dönmez. Pakete girerse lisans dosyaları
+Licenses/installed altına kopyalanır.

@@ -1,0 +1,10 @@
+Rufus 4.9
+Kullanım: PC Format USB Hazırla (Windows 11 ISO için
+önyüklenebilir USB yazma). Pakete gömülmez; sabit sürüm resmi
+kaynaktan indirilir ve Authenticode imzası (Akeo Consulting)
+doğrulanmazsa kullanılmaz.
+Lisans: GNU GPL v3 veya sonrası.
+Kaynak: https://github.com/pbatard/rufus
+Dağıtım notu: Rufus ayrı program olarak çalıştırılır ve bu programla
+birlikte dağıtılmaz. Birlikte dağıtım yapılırsa GPL şartları
+(kaynak kodu teklifi dahil) ayrıca yerine getirilir.

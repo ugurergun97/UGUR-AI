@@ -1,0 +1,9 @@
+Python
+Use: Language and standard library.
+License: Python Software Foundation License (PSF).
+Source: https://docs.python.org/3/license.html
+Distribution note: The copyright and license notice is preserved. If the
+installed Python's LICENSE file is found, it is copied under
+Licenses/installed. The packaged Python version is written to
+Licenses/00-RUNTIME-INVENTORY.txt; when the version changes, this record
+changes too.

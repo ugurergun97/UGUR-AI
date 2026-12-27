@@ -1,0 +1,9 @@
+QtPdf and Qt third-party components
+Use: PDF operations and internal components of Qt modules (such as
+PDFium, Abseil, FreeType).
+License: Varies by component.
+Source: https://doc.qt.io/qt-6/licenses-used-in-qt.html
+Distribution note: The notices are put into the package according to the
+exact Qt version used and the list of modules/plugins that actually
+enter the package. A Qt module that was collected in excess is either
+added with its notice or removed from the package.

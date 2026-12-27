@@ -1,0 +1,58 @@
+UGUR AI — PRIVACY POLICY
+Version 1.0.0 · Document version 2026.12.27-3
+
+1. Summary
+The Program keeps your data on your own computer. There is no
+analytics, advertising, tracking or telemetry. No data is sent to the
+developer.
+
+2. Data stored on the device
+In the %APPDATA%\Ugur AI folder: settings, friend list, messages, notes
+and note media, photos, entertainment library, weather locations, mail
+account records and mail cache, the first-run consent record
+(ilk_acilis_durumu.json) and the license documents. Deleting this folder
+removes this data.
+
+3. Credentials
+Mail passwords are not written to a file; they are stored in Windows
+Credential Manager. The Program does not write passwords to logs or
+settings files.
+
+4. Data leaving the device
+Only depending on the feature you use:
+- Weather: at startup and while the Program stays open, roughly every
+  10 minutes, it requests the selected location (default: Ankara) from
+  Open-Meteo; you do not need to open the Weather application. The
+  location search text and coordinates go to Open-Meteo.
+- Mail: only the IMAP/SMTP server you define is contacted.
+- Entertainment: only the stream addresses you add are contacted.
+- PC Tools: if you approve, WinUtil and Rufus are downloaded from the
+  official source; winget and driver pages contact the relevant provider.
+- Cloud message relay is off; if you enable it, the server you configure
+  is contacted.
+The Converter does not send files to an online service.
+
+5. Cookies and tracking
+The Program uses no cookies, fingerprinting or advertising identifiers.
+There is no embedded browser and no third-party measurement tool.
+
+6. Children's data
+The Program is not directed at children under 13 and does not knowingly
+collect data.
+
+7. Your rights
+Under KVKK and GDPR you have the right to access, correct and delete
+your data. Because the data is on your device, you exercise these rights
+directly by opening or deleting the folder. No data has been sent to the
+developer.
+
+8. Retention
+Data stays on the device until you delete it or remove the Program.
+
+9. Security
+TLS and certificate verification are mandatory for mail connections.
+File system security is the responsibility of the operating system.
+
+10. Changes and contact
+The current text is available on the page where the Program is published
+and on the Settings > Licenses and Copyrights page.

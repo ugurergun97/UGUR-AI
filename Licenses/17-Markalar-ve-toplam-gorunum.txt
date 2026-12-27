@@ -1,0 +1,35 @@
+Markalar ve toplam görünüm
+
+Bağımsızlık: Ugur AI bağımsız bir projedir. Telefon, işletim sistemi
+veya uygulama platformu marka sahipleriyle ve bu belgelerde adı geçen
+diğer şirketlerle bağlantılı değildir; onlar tarafından desteklenmez
+ve onaylanmaz. Bütün markalar sahiplerine aittir. Üçüncü taraf adları
+yalnızca tanımlayıcı amaçla kullanılır: açılan dosya biçimini,
+çalıştırılan harici aracı veya bağlanılan hizmeti belirtmek için.
+Windows, Microsoft'un markasıdır; PC Araçları Microsoft ile bağlantılı
+değildir, Windows adı yalnızca "Windows için" biçiminde tanımlayıcı
+olarak kullanılır.
+
+Tanıtım kuralı:
+- README, sürüm notları ve tanıtımda başka bir telefon, işletim
+  sistemi veya platformla benzetme yapılmaz.
+- Ekran görüntülerinde başka markaların logoları (Windows/pencere
+  logosu dahil), rozetleri veya ürün izlenimi verecek pazarlama dili
+  kullanılmaz; Ugur AI adı görünür bırakılır.
+
+Toplam görünüm kuralı:
+Telefon çerçevesi, ana ekran, alt kısayol çubuğu, üst bilgi çubuğu,
+ana ekrana dönüş çizgisi ve uygulama simgeleri tek tek işlevsel
+öğeler olabilir; risk, toplam görünümün belirli bir ürünü
+çağrıştırmasından doğar. Bu yüzden kendine özgü farklar korunur ve
+artırılır:
+- Kodla çizilen, duvar kâğıdı tonuna uyarlanan simgeler.
+- Kendi adlarını taşıyan, kodla üretilen duvar kâğıtları.
+- Üst sürükleme hapı ve altta Ugur AI imzası.
+- Türkçe uygulama adları ve bu projeye özgü uygulama kümesi
+  (Dönüştürücü, Eğlence, PC Araçları gibi).
+- Ölçü ve animasyonlarda bu projeye özgü davranışlar.
+
+Bu belge bir kayıt ve çalışma kuralıdır; görsel benzerliğin kendisini
+ortadan kaldırmaz. Toplam görünüm bir ürüne fazla yaklaşırsa çözüm
+belge değil, tasarım farkını artırmaktır.

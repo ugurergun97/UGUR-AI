@@ -1,0 +1,342 @@
+THIRD_PARTY_NOTICES
+Ugur AI 1.0.0
+Document version: 2026.12.27-3
+
+Turkish version: THIRD_PARTY_NOTICES
+
+This file covers the whole Ugur AI program: the home screen and all
+applications (Phone, Messages, Mail, Photos, Entertainment, Converter,
+Notes, Weather, Settings, PC Tools). Ugur AI's own code is not the
+subject of this notice; its own license is stated separately in the
+LICENSE file.
+
+This file is not legal advice. Its purpose is to make visible the
+components that are used, their licenses and their distribution terms.
+
+IMPORTANT DISTRIBUTION NOTE
+The copy of this file inside AppData/Ugur AI is a copy that is
+accessible on the user's device. The same documents are also in the
+repository root, on the release page and inside the exe; the AppData
+copy does not replace them. Compliance is checked against the list of
+files, DLLs and plugins that actually enter the package, not against the
+import list.
+
+Per-component details are in the Licenses folder (Turkish) and
+Licenses/en (English). The full license texts are the files
+Licenses/GPL-3.0.txt, LGPL-3.0.txt, LGPL-2.1.txt, Apache-2.0.txt and
+MPL-2.0.txt. If the application finds license files of installed Python
+packages at startup, it copies them under Licenses/installed and writes
+the versions into Licenses/00-RUNTIME-INVENTORY.txt.
+
+======================================================================
+A. COMPONENTS THAT ENTER / CAN ENTER THE PACKAGE
+======================================================================
+
+1) Python
+   Use: Programming language and standard library (imaplib, smtplib,
+   email, ssl, sqlite3, zipfile, tarfile and others).
+   License: Python Software Foundation License (PSF).
+   Source: https://docs.python.org/3/license.html
+   Note: The copyright and license notice is preserved. If the
+   installed Python's LICENSE file is found, it is copied under
+   Licenses/installed.
+
+2) PySide6, Qt and shiboken6
+   Use: Interface (QtCore, QtGui, QtWidgets), media playback and
+   metadata (QtMultimedia, QtMultimediaWidgets), PDF (QtPdf), SVG
+   (QtSvg), QtNetwork, QtOpenGL and the plugins that enter the package.
+   License: This project uses them under the open-source LGPLv3 option.
+   Qt for Python also offers GPL and commercial options; the one chosen
+   here is LGPLv3.
+   Packaging note: PySide6/Qt/shiboken6 6.12.1. The real version is
+   written to the startup inventory; if the version changes, the
+   notices are updated.
+   Source: https://doc.qt.io/qtforpython-6/licenses.html
+   Distribution terms:
+   - The distribution is a single-file portable exe (PyInstaller
+     onefile). The Qt, PySide6 and shiboken6 DLL/.pyd files are unpacked
+     on every run into the %TEMP%\\_MEI... folder, which is recreated
+     each time. There is no UPX, renaming, integrity lock or signature
+     lock.
+   - A user who wants to run with a modified Qt can rebuild the exe with
+     the source code and build_portable.py.
+   - The full texts of LGPLv3, GPLv3 and LGPLv2.1 (Licenses/LGPL-3.0.txt,
+     GPL-3.0.txt, LGPL-2.1.txt) and the third-party notices of
+     Qt 6.12.1 (under Licenses/installed-files) are in the package and
+     in the repository.
+   - The complete corresponding source code of these components must be
+     offered by the person distributing the binary package on the same
+     release page, or provided with a written offer (LGPLv3/GPLv3
+     requirement).
+   - The program's own license text cannot restrict the right to modify
+     the LGPL components and to reverse engineer for debugging such
+     modifications.
+
+3) FFmpeg libraries that ship with Qt Multimedia
+   Use: avcodec-63.dll, avformat-63.dll, avutil-61.dll,
+   swresample-7.dll, swscale-10.dll that ship with Qt for playback and
+   metadata.
+   License: LGPLv2.1 or later; may also contain BSD components.
+   Packaging note: FFmpeg 9.0.2 (n9.0.2) that ships with Qt Multimedia.
+   Source: https://ffmpeg.org/legal.html
+   Note: The Converter's external ffmpeg.exe program is not bundled;
+   this does not mean the libraries that ship with Qt are absent. These
+   DLLs are in the package. The full LGPL-2.1 text is in
+   Licenses/LGPL-2.1.txt; the corresponding FFmpeg source code must be
+   offered by the distributor.
+
+4) QtPdf and Qt third-party components
+   Use: PDF viewing/conversion and internal components of Qt modules
+   (such as PDFium, Abseil, FreeType).
+   License: Varies by component; the license files and third-party
+   notices of Qt 6.12.1 are copied under Licenses/installed-files.
+   Source: https://doc.qt.io/qt-6/licenses-used-in-qt.html
+
+5) Pillow 13.0.0 (embedded in the package)
+   Use: Image reading/writing, GIF frames, EXIF and filters.
+   License: HPND (MIT-CMU). The copyright notice is preserved.
+   Source: https://python-pillow.org/
+   Note: The Pillow wheel contains its own imaging libraries; the
+   license file of the installed package is copied under
+   Licenses/installed.
+
+6) psutil 7.2.2 (embedded in the package)
+   Use: Fallback information path for disk partitions and running
+   processes.
+   License: BSD 3-Clause.
+   Copyright: Copyright (c) 2009, Jay Loden, Dave Daeschler,
+   Giampaolo Rodola.
+   Source: https://github.com/giampaolo/psutil
+
+7) keyring 25.7.0 (embedded in the package)
+   Use: Storing the mail application password and the encrypted
+   database key in Windows Credential Manager.
+   License: MIT.
+   Source: https://github.com/jaraco/keyring
+   Dependencies (embedded in the package): jaraco.classes 3.4.0,
+   jaraco.context 6.1.2, jaraco.functools 4.6.0 (MIT) and
+   pywin32-ctypes 0.2.3 (BSD 3-Clause). The license files are copied
+   under Licenses/installed.
+
+8) requests 2.34.2 and its dependencies (embedded in the package)
+   Use: HTTP request to the configured message server. It runs only if
+   the closed cloud relay is enabled; in the default configuration the
+   cloud is off.
+   License: Apache License 2.0 (full text Licenses/Apache-2.0.txt).
+   Source: https://requests.readthedocs.io/
+   Dependencies: urllib3 2.8.1 (MIT), certifi 2026.11.20 (MPL-2.0; full
+   text Licenses/MPL-2.0.txt), charset-normalizer 3.5.3 (MIT),
+   idna 3.22 (BSD 3-Clause). Their notices and license files are kept
+   under Licenses/installed.
+
+9) SQLite
+   Use: Local mail cache (through Python sqlite3).
+   License: Public domain.
+   Source: https://www.sqlite.org/copyright.html
+
+10) sqlcipher3 0.5.4 / pysqlcipher3 (optional)
+    Use: Encrypted mail database option. If it is not installed and the
+    option is switched on, the program warns; it does not silently fall
+    back to unencrypted storage.
+    License: The Python bindings are under the zlib/libpng license; the
+    underlying SQLCipher library is under a BSD-style license (Zetetic
+    LLC).
+    Source: https://github.com/coleifer/sqlcipher3 and
+    https://www.zetetic.net/sqlcipher/
+
+======================================================================
+B. TOOLS NOT IN THE PACKAGE, INSTALLED BY THE USER / DOWNLOADED WITH
+   APPROVAL
+======================================================================
+
+11) Chris Titus Tech WinUtil 26.12.13
+    Use: Speed Up PC (for Windows). Not bundled; if the user accepts on
+    the approval screen, the pinned version is downloaded from the
+    official GitHub release, its SHA-256 hash is verified and it is run
+    as administrator.
+    Copyright: Copyright (c) 2022 CT Tech Group LLC
+    License: MIT. The full text is in Licenses/10-WinUtil-MIT.txt.
+    Source: https://github.com/ChrisTitusTech/winutil
+    Note: Tweak IDs are taken from the WinUtil configuration schema.
+    This program is not affiliated with Chris Titus Tech; using WinUtil
+    does not mean it is endorsed.
+
+12) Rufus 4.9
+    Use: Prepare Format USB (writing a bootable USB for a Windows 11
+    ISO). Not bundled; the pinned version is downloaded from the
+    official source and is not used if its Authenticode signature
+    (Akeo Consulting) cannot be verified.
+    License: GNU GPL v3 or later.
+    Source: https://github.com/pbatard/rufus
+    Note: Rufus is run as a separate program; it is not distributed with
+    this program. If the form of distribution changes, the GPL terms are
+    evaluated separately.
+
+13) FFmpeg program (ffmpeg.exe)
+    Use: Audio/video in the Converter. The program installed by the user
+    is run; the user installs it with winget on request (the Gyan build
+    is GPL).
+    License: Depending on the build, LGPLv2.1+ and optional GPL parts.
+    Source: https://ffmpeg.org/legal.html
+
+14) LibreOffice
+    Use: Office documents in the Converter (soffice).
+    License: MPLv2.
+    Source: https://www.libreoffice.org/licenses/
+
+15) Calibre
+    Use: E-books in the Converter (ebook-convert). DRM is not removed.
+    License: GPLv3.
+    Source: https://calibre-ebook.com/about
+
+16) 7-Zip
+    Use: Writing 7z and opening 7z/rar in the Converter.
+    License: LGPL; the RAR extraction code is also subject to the unRAR
+    restriction.
+    Source: https://www.7-zip.org/license.txt
+    Note: Creating RAR is allowed only with RARLAB software or a
+    license; this program does not create RAR.
+
+17) winget, PowerShell, Windows system tools and driver pages
+    Use: Updates, system information, running as administrator and
+    links to the official NVIDIA/AMD/Intel driver pages.
+    Note: These are components of the operating system or of the
+    relevant provider; they are not bundled and not distributed with
+    this program. Their names are used only descriptively. In bulk winget
+    updates the agreements are not accepted automatically on the user's
+    behalf; after the list and the approval a visible console opens.
+    When a missing tool is installed from the Converter, the acceptance
+    flags are used only after the approval that shows the license link.
+
+======================================================================
+C. ONLINE DATA AND SERVICES
+======================================================================
+
+18) Open-Meteo
+    Use: Weather forecast and location search.
+    Data license: CC BY 4.0. The visible attribution and license link in
+    the interface are not removed:
+    Weather data by Open-Meteo.com (adapted) · CC BY 4.0
+    https://open-meteo.com/ · https://creativecommons.org/licenses/by/4.0/
+    Note: The free endpoints are for non-commercial use according to the
+    service terms. The source of the location search data may include
+    GeoNames (CC BY); the attribution chain is preserved.
+    Source: https://open-meteo.com/en/licence
+
+19) The user's mail servers and stream addresses
+    Mail connects to the IMAP/SMTP servers defined by the user.
+    Entertainment connects to the radio/TV addresses the user adds; the
+    program contains no ready-made list or stream address. The license
+    of a list does not grant the broadcast rights of the streams in it.
+
+======================================================================
+D. IMAGES, ICONS, FONTS
+======================================================================
+
+- Application icons and the pointer cursor are drawn in code with
+  QPainter; no base64-embedded images and no external icon set are
+  used. The other cursors are Qt standard cursors.
+- The application icon file (assets/ugur_ai.ico and ugur_ai.png) is
+  generated by tools/make_icon.py in this repository; it contains no
+  external image.
+- Wallpapers are generated in code. Photos chosen by the user are the
+  user's own files.
+- No font file is distributed; the Windows system font (Segoe UI, or
+  Arial if missing) is used. Emoji are drawn with the operating system's
+  font.
+- The source of every visual is recorded in ASSET_SOURCES.md.
+
+======================================================================
+E. FILE FORMATS AND CODECS
+======================================================================
+
+Writing extension names is descriptive use. A format being free to open
+does not mean every codec inside it is patent-free.
+
+- Images: PNG, JPG/JPEG/JFIF, GIF, WebP, AVIF, SVG, BMP/DIB, ICO,
+  PPM/PGM/PBM, XBM/XPM, TGA, TIFF are open or their patents have
+  expired. HEIC/HEIF (HEVC), JP2/J2K, DDS and PSD are read only if
+  supported; no codec is bundled.
+- Audio/video: FLAC, OGG/OGA, OPUS, OGV, WEBM, MKV/MKA, WAV, AIFF, MIDI,
+  WavPack are open; the MP3 patent program ended in 2017. The H.264,
+  HEVC and AAC codecs inside containers such as MP4, M4A, M4V, MOV, 3GP,
+  MPG, TS may be subject to patent pools. Closed formats are read only
+  as sources, with the user's FFmpeg.
+- Documents: PDF (ISO 32000; free license for the necessary patents),
+  DOCX/XLSX/PPTX (Office Open XML; Microsoft Open Specification
+  Promise), DOC/XLS/PPT (same pledge), ODT/ODS/ODP (OpenDocument), RTF.
+  PAGES, NUMBERS and KEY are closed formats; they are read only if the
+  user's LibreOffice supports them, never written.
+- E-books/archives: EPUB and FB2 are open, CBZ is ZIP-based. MOBI, AZW
+  and AZW3 are closed formats; conversion is done with the user's
+  Calibre. ZIP, TAR, GZ, BZ2, XZ are open; for 7Z and RAR see the 7-Zip
+  note above. B64/BASE64 and HEX are encodings.
+- Text/data extensions are plain text or open standards; the copyright
+  in the content, especially in code files, belongs to its owner.
+
+======================================================================
+F. TRADEMARKS AND OVERALL LOOK
+======================================================================
+
+This program is independent; it is not affiliated with the owners of
+phone, operating system or platform trademarks and is not endorsed by
+them. Windows is a trademark of Microsoft; PC Tools is not affiliated
+with Microsoft, the name Windows is used only descriptively and no
+Windows/window logo is used.
+No comparison with another product is made in promotion, and no logos of
+other brands are used. In the overall look of the phone frame, home
+screen, bottom shortcut bar, status bar, home-return line and
+application icons, the differences specific to this project (icons drawn
+in code and adapted to the wallpaper, the Ugur AI signature, the top
+drag pill, Turkish application names, own wallpaper names) are kept and
+increased. Detail: Licenses/en/17-Trademarks-and-overall-look.txt
+
+======================================================================
+G. WHAT THE PACKAGE CONTAINS AND DISTRIBUTION
+======================================================================
+
+Ugur AI's own code is under the GNU GPL version 3 or later
+(GPL-3.0-or-later); the full text is in the LICENSE file. The source
+code is in the GitHub repository where the program is published. The
+program was created by Uğur ERGÜN together with Meta AI (see
+COPYRIGHT.md); Meta Platforms, Inc. is not affiliated with it.
+
+Components embedded in the portable exe (PyInstaller onefile):
+- The Python 3.12.10 standard library (PSF License)
+- PySide6 / Qt / shiboken6 6.12.1: QtCore, QtGui, QtWidgets,
+  QtMultimedia, QtMultimediaWidgets, QtPdf, QtSvg, QtNetwork, QtOpenGL
+  and QtQml/QtQuick/QtVirtualKeyboard (as a dependency of the
+  QtVirtualKeyboard plugin); plugins: platforms, styles, imageformats,
+  iconengines, multimedia, networkinformation, tls, generic,
+  platforminputcontexts; Qt translation files (.qm)
+- The FFmpeg 9.0.2 libraries that ship with Qt Multimedia: avcodec-63,
+  avformat-63, avutil-61 (LGPLv2.1+). swresample-7 and swscale-10 also
+  ship with Qt; this list is updated if the package contents change.
+- Pillow 13.0.0 (HPND/MIT-CMU)
+- psutil 7.2.2 (BSD 3-Clause)
+- keyring 25.7.0, jaraco.classes 3.4.0, jaraco.context 6.1.2,
+  jaraco.functools 4.6.0 (MIT), pywin32-ctypes 0.2.3 (BSD 3-Clause)
+- requests 2.34.2 (Apache-2.0), urllib3 2.8.1 (MIT),
+  certifi 2026.11.20 (MPL-2.0), charset-normalizer 3.5.3 (MIT),
+  idna 3.22 (BSD 3-Clause)
+- Microsoft Visual C++ runtime DLLs (VCRUNTIME140, MSVCP140) and OpenSSL
+  (libssl-3, libcrypto-3; for the Python ssl module)
+
+Not embedded in the package: ffmpeg.exe, LibreOffice, Calibre, 7-Zip,
+Rufus, WinUtil, sqlcipher3/pysqlcipher3, QtWebEngine.
+
+What must be observed in distribution:
+- The person distributing the binary package provides the source code
+  and the LICENSE file on the same release page, as GPL-3.0-or-later
+  requires.
+- The complete corresponding source code of the components under
+  LGPLv3/LGPLv2.1 - Qt, PySide6, shiboken6 and FFmpeg (including the Qt
+  6.12.1 source archive and the FFmpeg 9.0.2 source that Qt uses) - must
+  be offered on the same release page, or a written offer must be made.
+  A link to a general download page alone is not considered enough.
+- The full license texts (GPL-3.0.txt, LGPL-3.0.txt, LGPL-2.1.txt,
+  Apache-2.0.txt, MPL-2.0.txt) and the Qt 6.12 third-party notices
+  (Licenses/installed-files/Qt-6.12.1) stay in the package and in the
+  repository.
+- Signing the exe gives trust but does not replace the license
+  obligations.

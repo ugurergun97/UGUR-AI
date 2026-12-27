@@ -1,0 +1,25 @@
+PySide6 / Qt / shiboken6 6.12.1
+Use: QtCore, QtGui, QtWidgets, QtMultimedia, QtMultimediaWidgets, QtPdf,
+QtSvg, QtNetwork, QtOpenGL, QtQml/QtQuick/QtVirtualKeyboard and the
+plugins that enter the package.
+License: This project uses the LGPLv3 option. Qt for Python also offers
+GPL and commercial options.
+Packaging note: 6.12.1. The real version is written to the startup
+inventory.
+Source: https://doc.qt.io/qtforpython-6/licenses.html
+Distribution note:
+- Onefile portable exe distribution; no UPX. The Qt DLL and .pyd files
+  are unpacked on every run into the %TEMP%\_MEI... folder, which is
+  recreated each time. To run with a modified Qt, the exe is rebuilt
+  with the source code and build_portable.py.
+- There is no integrity or signature lock that rejects a modified Qt.
+- The full texts of LGPLv3, GPLv3 and LGPLv2.1 are in
+  Licenses/LGPL-3.0.txt, GPL-3.0.txt and LGPL-2.1.txt. The license files
+  copied from installed packages are under Licenses/installed; the
+  third-party notices of Qt 6.12 are under
+  Licenses/installed-files/Qt-6.12.1.
+- The complete corresponding source code must be offered by the
+  distributor on the same release page, or provided with a written
+  offer.
+- The program's own license text cannot restrict the right to modify the
+  LGPL components and the right to reverse engineer for debugging.

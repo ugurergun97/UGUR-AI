@@ -1,0 +1,12 @@
+Pillow 13.0.0 (pakete gömülüdür)
+Kullanım: Görsel okuma/yazma, GIF kareleri, EXIF, filtreler.
+Lisans: HPND (MIT-CMU).
+Telif: The Python Imaging Library (PIL) Copyright (c) 1997-2011 by
+Secret Labs AB; Copyright (c) 1995-2011 by Fredrik Lundh; Pillow
+Copyright (c) Alex Clark and contributors.
+İzin özeti: Telif bildirimi bütün kopyalarda korunmak şartıyla
+kullanma, kopyalama, değiştirme ve dağıtma ücretsiz olarak serbesttir;
+yazılım garanti verilmeden sunulur.
+Kaynak: https://python-pillow.org/
+Dağıtım notu: Pillow tekerleği kendi görsel kütüphanelerini içerir.
+Kurulu paketin lisans dosyası Licenses/installed altına kopyalanır.

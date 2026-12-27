@@ -1,0 +1,14 @@
+Windows system components and driver pages
+Use: Updates with winget, system information and running as
+administrator with PowerShell, Windows Credential Manager, links to the
+official NVIDIA, AMD and Intel driver download pages.
+Note: These are components of the operating system or of the relevant
+provider; they are not bundled and not distributed with this program.
+The names are used only descriptively, logos are not used.
+The winget bulk update does not start when the card is clicked; first
+the update list and an approval window are shown, then a visible
+console opens without agreement-acceptance flags. If an agreement is
+asked, the user decides in the console.
+Windows is a trademark of Microsoft; PC Tools is not affiliated with
+Microsoft and is not endorsed by Microsoft. This program is not
+affiliated with the relevant companies either.

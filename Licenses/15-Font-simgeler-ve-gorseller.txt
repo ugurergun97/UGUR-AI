@@ -1,0 +1,9 @@
+Fontlar, simgeler ve görseller
+- Font dosyası dağıtılmaz; Windows sistem fontu (Segoe UI, yoksa
+  Arial) ve işletim sistemi emoji fontu kullanılır.
+- Uygulama simgeleri ve işaretçi imleci QPainter ile koddan çizilir;
+  harici simge seti ve base64 gömülü görsel kullanılmaz.
+- Duvar kâğıtları kodla üretilir ve kendi adlarını taşır.
+- Kullanıcı fotoğrafları, müzikleri, videoları ve yayın adresleri
+  kullanıcının kendi içerikleridir; hak ve sorumluluk kullanıcıdadır.
+Ayrıntılı kayıt: ASSET_SOURCES.md (Ugur AI klasörünün kökünde).

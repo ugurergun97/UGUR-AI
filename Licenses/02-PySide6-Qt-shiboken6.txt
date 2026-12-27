@@ -1,0 +1,23 @@
+PySide6 / Qt / shiboken6 6.12.1
+Kullanım: QtCore, QtGui, QtWidgets, QtMultimedia,
+QtMultimediaWidgets, QtPdf, QtSvg, QtNetwork, QtOpenGL,
+QtQml/QtQuick/QtVirtualKeyboard ve pakete giren eklentiler.
+Lisans: Bu proje LGPLv3 seçeneğini kullanır. Qt for Python ayrıca
+GPL ve ticari seçenekler sunar.
+Paketleme notu: 6.12.1. Gerçek sürüm açılış envanterine yazılır.
+Kaynak: https://doc.qt.io/qtforpython-6/licenses.html
+Dağıtım notu:
+- Onefile portable exe dağıtımı; UPX yok. Qt DLL ve .pyd dosyaları
+  her çalıştırmada yeniden oluşturulan %TEMP%\_MEI... klasörüne
+  açılır. Değiştirilmiş Qt ile çalıştırmak için kaynak kodu ve
+  build_portable.py ile exe yeniden derlenir.
+- Değiştirilmiş Qt'yi reddeden bütünlük veya imza kilidi yoktur.
+- LGPLv3, GPLv3 ve LGPLv2.1 tam metinleri Licenses/LGPL-3.0.txt,
+  GPL-3.0.txt ve LGPL-2.1.txt dosyalarındadır. Kurulu paketlerden
+  kopyalanan lisans dosyaları Licenses/installed altındadır; Qt 6.12
+  üçüncü taraf bildirimleri Licenses/installed-files/Qt-6.12.1
+  altındadır.
+- Tam karşılık gelen kaynak kodu, dağıtıcı tarafından aynı sürüm
+  sayfasında sunulmalı veya yazılı teklifle sağlanmalıdır.
+- Kendi lisans metni, LGPL bileşenlerini değiştirme ve hata ayıklama
+  için tersine mühendislik hakkını kısıtlayamaz.

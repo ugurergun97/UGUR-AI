@@ -1,0 +1,13 @@
+SQLite and SQLCipher
+SQLite use: Local mail cache (Python sqlite3).
+SQLite license: Public domain. https://www.sqlite.org/copyright.html
+
+sqlcipher3 0.5.4 / pysqlcipher3 (optional)
+Use: Encrypted mail database option.
+License: The Python bindings are under zlib/libpng; the underlying
+SQLCipher library is under a BSD-style license, Copyright Zetetic LLC.
+Source: https://github.com/coleifer/sqlcipher3
+https://www.zetetic.net/sqlcipher/
+Distribution note: If the package is not installed, the program does not
+silently fall back to unencrypted storage. If it enters the package, its
+license files are copied under Licenses/installed.

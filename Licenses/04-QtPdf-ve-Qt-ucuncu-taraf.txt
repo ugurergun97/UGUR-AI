@@ -1,0 +1,8 @@
+QtPdf ve Qt üçüncü taraf bileşenleri
+Kullanım: PDF işlemleri ve Qt modüllerinin iç bileşenleri (PDFium,
+Abseil, FreeType gibi).
+Lisans: Bileşene göre değişir.
+Kaynak: https://doc.qt.io/qt-6/licenses-used-in-qt.html
+Dağıtım notu: Bildirimler, kullanılan tam Qt sürümüne ve pakete
+gerçekten giren modül/eklenti listesine göre pakete konur. Fazladan
+toplanan Qt modülü ya bildirimiyle eklenir ya paketten çıkarılır.

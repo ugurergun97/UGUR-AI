@@ -1,0 +1,12 @@
+Open-Meteo and location data
+Use: Weather forecast and location search.
+Data license: Attribution 4.0 International (CC BY 4.0).
+The required attribution stays visible where the data is shown:
+Weather data by Open-Meteo.com (adapted) · CC BY 4.0
+https://open-meteo.com/ · https://creativecommons.org/licenses/by/4.0/
+Terms: https://open-meteo.com/en/licence and
+https://open-meteo.com/en/terms
+Note: The free endpoints are for non-commercial use; before commercial
+distribution a suitable plan and the current terms are checked. The
+source of the location search data may include GeoNames (CC BY); the
+attribution chain is preserved and changes are indicated.

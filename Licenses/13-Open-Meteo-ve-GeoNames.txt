@@ -1,0 +1,12 @@
+Open-Meteo ve konum verisi
+Kullanım: Hava durumu tahmini ve konum arama.
+Veri lisansı: Attribution 4.0 International (CC BY 4.0).
+Gerekli atıf, verinin gösterildiği yerde görünür kalır:
+Weather data by Open-Meteo.com (adapted) · CC BY 4.0
+https://open-meteo.com/ · https://creativecommons.org/licenses/by/4.0/
+Şartlar: https://open-meteo.com/en/licence ve
+https://open-meteo.com/en/terms
+Not: Ücretsiz uç noktalar ticari olmayan kullanım içindir; ticari
+dağıtımdan önce uygun plan ve güncel şartlar kontrol edilir. Konum
+arama verisinin kaynağında GeoNames (CC BY) bulunabilir; atıf
+zinciri korunur ve değişiklik yapıldığı belirtilir.

@@ -1,0 +1,28 @@
+Dosya biçimleri ve codec'ler
+Uzantı adlarını yazmak tanımlayıcı kullanımdır. Biçimin ücretsiz
+açılması, codec'in patentsiz olduğu anlamına gelmez.
+
+Görsel: PNG, JPG/JPEG/JFIF, GIF, WebP, AVIF, SVG, BMP/DIB, ICO,
+PPM/PGM/PBM, XBM/XPM, TGA, TIFF açık veya patent süresi dolmuştur.
+HEIC/HEIF, JP2/J2K, DDS, PSD yalnızca destekleniyorsa okunur.
+
+Ses/video: FLAC, OGG/OGA, OPUS, OGV, WEBM, MKV/MKA, WAV, AIFF,
+MIDI, WavPack açıktır; MP3 patent programı 2017'de sona ermiştir.
+MP4, M4A, M4V, MOV, 3GP, MPG, TS kaplarındaki H.264, HEVC ve AAC
+patent havuzlarına tabi olabilir. Kapalı biçimler yalnızca kaynak
+olarak kullanıcının FFmpeg'i ile okunur; codec dağıtılmaz.
+
+Belge: PDF ISO 32000 standardıdır ve gerekli patentler için ücretsiz
+lisans verilmiştir. DOCX/XLSX/PPTX Office Open XML standardıdır;
+DOC/XLS/PPT ile birlikte Microsoft Open Specification Promise
+kapsamındadır. ODT/ODS/ODP OpenDocument standardıdır. PAGES, NUMBERS
+ve KEY kapalı biçimlerdir; yalnızca kullanıcının LibreOffice'i
+destekliyorsa okunur, yazılmaz.
+
+E-kitap/arşiv: EPUB ve FB2 açık, CBZ ZIP tabanlıdır. MOBI, AZW ve
+AZW3 kapalı biçimlerdir; dönüşüm kullanıcının Calibre'si ile yapılır
+ve DRM kaldırılmaz. ZIP, TAR, GZ, BZ2, XZ açıktır. 7Z ve RAR için
+12-Donusturucu-harici-araclar.txt dosyasına bakılır.
+
+Metin/veri: Düz metin veya açık standarttır; içeriğin telifi
+sahibine aittir.

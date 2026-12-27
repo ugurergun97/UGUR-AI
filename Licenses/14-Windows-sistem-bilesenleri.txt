@@ -1,0 +1,14 @@
+Windows sistem bileşenleri ve sürücü sayfaları
+Kullanım: winget ile güncelleme, PowerShell ile sistem bilgisi ve
+yönetici çalıştırma, Windows Credential Manager, resmi NVIDIA, AMD
+ve Intel sürücü indirme sayfalarına bağlantılar.
+Not: Bunlar işletim sisteminin veya ilgili sağlayıcının
+bileşenleridir; pakete gömülmez ve bu programla dağıtılmaz. Adlar
+yalnızca tanımlayıcı amaçla kullanılır, logolar kullanılmaz.
+winget toplu güncellemesi karta tıklanınca başlamaz; önce
+güncelleme listesi ve onay penceresi gösterilir, sonra sözleşme
+kabul bayrakları olmadan görünür konsol açılır. Sözleşme
+sorulursa kararı kullanıcı konsolda verir.
+Windows, Microsoft'un markasıdır; PC Araçları Microsoft ile bağlantılı
+değildir ve Microsoft tarafından onaylanmaz. Bu program ilgili
+şirketlerle de bağlantılı değildir.

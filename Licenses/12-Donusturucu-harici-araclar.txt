@@ -1,0 +1,27 @@
+Dönüştürücü harici araçları (pakete gömülmez)
+
+FFmpeg programı (ffmpeg.exe): Ses/video dönüşümü. Kullanıcının
+kurduğu program çalıştırılır; winget ile kurulan Gyan derlemesi
+GPL'dir. FFmpeg genel olarak LGPLv2.1+ ve isteğe bağlı GPL
+parçaları içerir. https://ffmpeg.org/legal.html
+
+LibreOffice (soffice): Office belgeleri. MPLv2.
+https://www.libreoffice.org/licenses/
+
+Calibre (ebook-convert): E-kitap dönüşümü, DRM kaldırılmaz. GPLv3.
+https://calibre-ebook.com/about
+
+7-Zip (7z): 7z yazma, 7z/rar açma. LGPL; RAR açma kodu ayrıca
+unRAR kısıtına tabidir. RAR oluşturmak yalnızca RARLAB yazılımına
+veya lisansına izinlidir; bu program RAR oluşturmaz.
+https://www.7-zip.org/license.txt
+
+Ortak kural: Bu araçlar bu programla dağıtılmaz. Kullanıcı isterse
+winget ile kendi bilgisayarına kurar veya resmi sayfadan indirir.
+Kurulumdan önce aracın lisans bağlantısını gösteren ayrı onay
+penceresi açılır. --accept-package-agreements ve
+--accept-source-agreements bayrakları yalnızca kullanıcı bu
+pencerede kabul ederse kullanılır; kabul etmezse kurulum başlamaz.
+Kurulum komutu özeti: winget install --id <paket kimliği> -e
+Kimlikler: Gyan.FFmpeg, TheDocumentFoundation.LibreOffice,
+calibre.calibre, 7zip.7zip.

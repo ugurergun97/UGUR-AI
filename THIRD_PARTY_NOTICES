@@ -1,0 +1,319 @@
+THIRD_PARTY_NOTICES
+Ugur AI 1.0.0
+Belge sürümü: 2026.12.27-3
+
+Bu dosya, Ugur AI programının tamamını kapsar: ana ekran ve bütün
+uygulamalar (Telefon, Mesajlar, Mail, Fotoğraflar, Eğlence,
+Dönüştürücü, Notlar, Hava Durumu, Ayarlar, PC Araçları).
+Ugur AI'ın kendi kodu bu bildirimin konusu değildir; kendi lisansı
+ayrıca LICENSE dosyasında belirtilir.
+
+Bu dosya hukuki danışmanlık değildir. Amaç, kullanılan bileşenleri,
+lisanslarını ve dağıtım şartlarını görünür kılmaktır.
+
+ÖNEMLİ DAĞITIM NOTU
+Bu dosyanın AppData/Ugur AI içindeki kopyası, kullanıcının cihazında
+erişilebilir bir kopyadır. Aynı belgeler depo kökünde, sürüm sayfasında
+ve exe'nin içinde de bulunur; AppData kopyası bunların yerini tutmaz.
+Uyum, import listesine göre değil, pakete gerçekten giren dosya, DLL ve
+eklenti listesine göre denetlenir.
+
+Bileşen bazında ayrıntılar Licenses klasöründedir. Tam lisans metinleri
+Licenses/GPL-3.0.txt, LGPL-3.0.txt, LGPL-2.1.txt, Apache-2.0.txt ve
+MPL-2.0.txt dosyalarındadır. Uygulama açılışta kurulu Python
+paketlerinin lisans dosyalarını bulursa Licenses/installed altına
+kopyalar ve sürümleri Licenses/00-RUNTIME-INVENTORY.txt içine yazar.
+
+======================================================================
+A. PAKETE GİREN / GİREBİLEN BİLEŞENLER
+======================================================================
+
+1) Python
+   Kullanım: Programlama dili ve standart kütüphane (imaplib, smtplib,
+   email, ssl, sqlite3, zipfile, tarfile ve diğerleri).
+   Lisans: Python Software Foundation License (PSF).
+   Kaynak: https://docs.python.org/3/license.html
+   Not: Telif ve lisans bildirimi korunur. Kurulu Python'un LICENSE
+   dosyası bulunursa Licenses/installed altına kopyalanır.
+
+2) PySide6, Qt ve shiboken6
+   Kullanım: Arayüz (QtCore, QtGui, QtWidgets), medya oynatma ve
+   metadata (QtMultimedia, QtMultimediaWidgets), PDF (QtPdf), SVG
+   (QtSvg), QtNetwork, QtOpenGL ve pakete giren eklentiler.
+   Lisans: Bu proje açık kaynak seçeneğiyle LGPLv3 altında kullanır.
+   Qt for Python ayrıca GPL ve ticari seçenekler sunar; burada seçilen
+   LGPLv3'tür.
+   Paketleme notu: PySide6/Qt/shiboken6 6.12.1. Gerçek sürüm açılış
+   envanterine yazılır; sürüm değişirse bildirimler güncellenir.
+   Kaynak: https://doc.qt.io/qtforpython-6/licenses.html
+   Dağıtım şartları:
+   - Dağıtım tek dosya portable exe'dir (PyInstaller onefile). Qt,
+     PySide6 ve shiboken6 DLL/.pyd dosyaları her çalıştırmada yeniden
+     oluşturulan %TEMP%\\_MEI... klasörüne açılır. UPX, yeniden
+     adlandırma, bütünlük kilidi veya imza kilidi yoktur.
+   - Değiştirilmiş Qt ile çalıştırmak isteyen kullanıcı, kaynak kodu ve
+     build_portable.py ile exe'yi yeniden derleyebilir.
+   - LGPLv3, GPLv3 ve LGPLv2.1 tam metinleri (Licenses/LGPL-3.0.txt,
+     GPL-3.0.txt, LGPL-2.1.txt) ile Qt 6.12.1'ın üçüncü taraf
+     bildirimleri (Licenses/installed-files altında) pakette ve depoda
+     bulunur.
+   - Bu bileşenlerin tam karşılık gelen kaynak kodu, ikili paketi
+     dağıtan kişi tarafından aynı sürüm sayfasında sunulmalı veya
+     yazılı teklifle sağlanmalıdır (LGPLv3/GPLv3 şartı).
+   - Kendi lisans metni, LGPL bileşenlerini değiştirme ve bu
+     değişikliği hata ayıklamak için tersine mühendislik yapma hakkını
+     kısıtlayamaz.
+
+3) Qt Multimedia ile gelen FFmpeg kütüphaneleri
+   Kullanım: Oynatma ve metadata için Qt ile gelen avcodec-63.dll,
+   avformat-63.dll, avutil-61.dll, swresample-7.dll, swscale-10.dll.
+   Lisans: LGPLv2.1 veya sonrası; ayrıca BSD bileşenleri içerebilir.
+   Paketleme notu: Qt Multimedia ile gelen FFmpeg 9.0.2 (n9.0.2).
+   Kaynak: https://ffmpeg.org/legal.html
+   Not: Dönüştürücünün harici ffmpeg.exe programı pakete gömülmez;
+   bu, Qt ile gelen kütüphanelerin de yok olduğu anlamına gelmez.
+   Bu DLL'ler pakette bulunur. LGPL-2.1 tam metni
+   Licenses/LGPL-2.1.txt içindedir; karşılık gelen FFmpeg kaynak kodu
+   dağıtıcı tarafından sunulmalıdır.
+
+4) QtPdf ve Qt üçüncü taraf bileşenleri
+   Kullanım: PDF görüntüleme/dönüştürme ve Qt modüllerinin iç
+   bileşenleri (PDFium, Abseil, FreeType gibi).
+   Lisans: Bileşene göre değişir; Qt 6.12.1'ın lisans dosyaları ve
+   üçüncü taraf bildirimleri Licenses/installed-files altına kopyalanır.
+   Kaynak: https://doc.qt.io/qt-6/licenses-used-in-qt.html
+
+5) Pillow 13.0.0 (pakete gömülüdür)
+   Kullanım: Görsel okuma/yazma, GIF kareleri, EXIF ve filtreler.
+   Lisans: HPND (MIT-CMU). Telif bildirimi korunur.
+   Kaynak: https://python-pillow.org/
+   Not: Pillow tekerleği kendi görsel kütüphanelerini içerir; kurulu
+   paketin lisans dosyası Licenses/installed altına kopyalanır.
+
+6) psutil 7.2.2 (pakete gömülüdür)
+   Kullanım: Disk bölümleri ve çalışan süreçler için yedek bilgi yolu.
+   Lisans: BSD 3-Clause.
+   Telif: Copyright (c) 2009, Jay Loden, Dave Daeschler,
+   Giampaolo Rodola.
+   Kaynak: https://github.com/giampaolo/psutil
+
+7) keyring 25.7.0 (pakete gömülüdür)
+   Kullanım: Mail uygulama şifresini ve şifreli veritabanı anahtarını
+   Windows Credential Manager içinde saklamak.
+   Lisans: MIT.
+   Kaynak: https://github.com/jaraco/keyring
+   Bağımlılıklar (pakete gömülüdür): jaraco.classes 3.4.0,
+   jaraco.context 6.1.2, jaraco.functools 4.6.0 (MIT) ve
+   pywin32-ctypes 0.2.3 (BSD 3-Clause). Lisans dosyaları
+   Licenses/installed altına kopyalanır.
+
+8) requests 2.34.2 ve bağımlılıkları (pakete gömülüdür)
+   Kullanım: Yapılandırılan mesaj sunucusuna HTTP isteği. Yalnızca
+   kapalı bulut aktarımı etkinleştirilirse çalışır; varsayılan
+   yapılandırmada bulut kapalıdır.
+   Lisans: Apache License 2.0 (tam metin Licenses/Apache-2.0.txt).
+   Kaynak: https://requests.readthedocs.io/
+   Bağımlılıklar: urllib3 2.8.1 (MIT), certifi 2026.11.20 (MPL-2.0;
+   tam metin Licenses/MPL-2.0.txt), charset-normalizer 3.5.3 (MIT),
+   idna 3.22 (BSD 3-Clause). Bildirimleri ve lisans dosyaları
+   Licenses/installed altında korunur.
+
+9) SQLite
+   Kullanım: Mail yerel önbelleği (Python sqlite3 üzerinden).
+   Lisans: Kamu malı (public domain).
+   Kaynak: https://www.sqlite.org/copyright.html
+
+10) sqlcipher3 0.5.4 / pysqlcipher3 (isteğe bağlı)
+    Kullanım: Şifreli mail veritabanı seçeneği. Kurulu değilse ve
+    seçenek açılırsa program uyarır; sessizce şifresiz depolamaya
+    dönmez.
+    Lisans: Python bağlamaları zlib/libpng lisansı; alttaki SQLCipher
+    kütüphanesi BSD tarzı lisans (Zetetic LLC).
+    Kaynak: https://github.com/coleifer/sqlcipher3 ve
+    https://www.zetetic.net/sqlcipher/
+
+======================================================================
+B. PAKETE GÖMÜLMEYEN, KULLANICININ KURDUĞU / ONAYLA İNDİRİLEN ARAÇLAR
+======================================================================
+
+11) Chris Titus Tech WinUtil 26.12.13
+    Kullanım: PC Hızlandır (Windows için). Pakete gömülmez; kullanıcı
+    onay ekranında kabul ederse sabit sürüm resmi GitHub sürümünden
+    indirilir, SHA-256 özeti doğrulanır, yönetici olarak çalıştırılır.
+    Telif: Copyright (c) 2022 CT Tech Group LLC
+    Lisans: MIT. Tam metin Licenses/10-WinUtil-MIT.txt içindedir.
+    Kaynak: https://github.com/ChrisTitusTech/winutil
+    Not: Tweak kimlikleri WinUtil yapılandırma şemasından alınmıştır.
+    Bu program Chris Titus Tech ile bağlantılı değildir; WinUtil
+    kullanılması onaylandığı anlamına gelmez.
+
+12) Rufus 4.9
+    Kullanım: PC Format USB Hazırla (Windows 11 ISO için
+    önyüklenebilir USB yazma). Pakete gömülmez; sabit sürüm resmi
+    kaynaktan indirilir, Authenticode imzası (Akeo Consulting)
+    doğrulanmazsa kullanılmaz.
+    Lisans: GNU GPL v3 veya sonrası.
+    Kaynak: https://github.com/pbatard/rufus
+    Not: Rufus ayrı bir program olarak çalıştırılır; bu programla
+    birlikte dağıtılmaz. Dağıtım biçimi değişirse GPL şartları ayrıca
+    değerlendirilir.
+
+13) FFmpeg programı (ffmpeg.exe)
+    Kullanım: Dönüştürücüde ses/video. Kullanıcının kurduğu program
+    çalıştırılır; istenirse winget ile kullanıcı kurar (Gyan derlemesi
+    GPL'dir).
+    Lisans: Derlemeye göre LGPLv2.1+ ve isteğe bağlı GPL parçaları.
+    Kaynak: https://ffmpeg.org/legal.html
+
+14) LibreOffice
+    Kullanım: Dönüştürücüde Office belgeleri (soffice).
+    Lisans: MPLv2.
+    Kaynak: https://www.libreoffice.org/licenses/
+
+15) Calibre
+    Kullanım: Dönüştürücüde e-kitap (ebook-convert). DRM kaldırılmaz.
+    Lisans: GPLv3.
+    Kaynak: https://calibre-ebook.com/about
+
+16) 7-Zip
+    Kullanım: Dönüştürücüde 7z yazma, 7z/rar açma.
+    Lisans: LGPL; RAR açma kodu ayrıca unRAR kısıtına tabidir.
+    Kaynak: https://www.7-zip.org/license.txt
+    Not: RAR oluşturmak yalnızca RARLAB yazılımına veya lisansına
+    izinlidir; bu program RAR oluşturmaz.
+
+17) winget, PowerShell, Windows sistem araçları ve sürücü sayfaları
+    Kullanım: Güncelleme, sistem bilgisi, yönetici çalıştırma ve
+    NVIDIA/AMD/Intel resmi sürücü sayfalarına bağlantılar.
+    Not: Bunlar işletim sisteminin veya ilgili sağlayıcının
+    bileşenleridir; pakete gömülmez ve bu programla dağıtılmaz.
+    Adları yalnızca tanımlayıcı amaçla kullanılır. Toplu winget
+    güncellemesinde sözleşmeler kullanıcı adına otomatik kabul
+    edilmez; liste ve onaydan sonra görünür konsol açılır.
+    Dönüştürücüde eksik araç kurulumunda kabul bayrakları yalnızca
+    lisans bağlantısını gösteren onaydan sonra kullanılır.
+
+======================================================================
+C. ÇEVRİMİÇİ VERİ VE HİZMETLER
+======================================================================
+
+18) Open-Meteo
+    Kullanım: Hava durumu tahmini ve konum arama.
+    Veri lisansı: CC BY 4.0. Arayüzde görünür atıf ve lisans
+    bağlantısı kaldırılmaz:
+    Weather data by Open-Meteo.com (adapted) · CC BY 4.0
+    https://open-meteo.com/ · https://creativecommons.org/licenses/by/4.0/
+    Not: Ücretsiz uç noktalar hizmet şartlarına göre ticari olmayan
+    kullanım içindir. Konum arama verisinin kaynağında GeoNames
+    (CC BY) bulunabilir; atıf zinciri korunur.
+    Kaynak: https://open-meteo.com/en/licence
+
+19) Kullanıcının posta sunucuları ve yayın adresleri
+    Mail, kullanıcının tanımladığı IMAP/SMTP sunucularına bağlanır.
+    Eğlence, kullanıcının eklediği radyo/TV adreslerine bağlanır;
+    program hazır liste veya yayın adresi içermez. Bir listenin
+    lisansı, içindeki yayınların yayın hakkını vermez.
+
+======================================================================
+D. GÖRSELLER, SİMGELER, FONTLAR
+======================================================================
+
+- Uygulama simgeleri ve işaretçi imleci QPainter ile koddan çizilir;
+  base64 gömülü görsel ve harici simge seti kullanılmaz. Diğer
+  imleçler Qt standart imleçleridir.
+- Duvar kâğıtları kodla üretilir. Kullanıcının seçtiği fotoğraflar
+  kullanıcının kendi dosyalarıdır.
+- Font dosyası dağıtılmaz; Windows sistem fontu (Segoe UI, yoksa
+  Arial) kullanılır. Emoji, işletim sisteminin fontuyla çizilir.
+- Her görselin kaynağı ASSET_SOURCES.md dosyasında kayıtlıdır.
+
+======================================================================
+E. DOSYA BİÇİMLERİ VE CODEC'LER
+======================================================================
+
+Uzantı adlarını yazmak tanımlayıcı kullanımdır. Bir biçimin ücretsiz
+açılması, içindeki her codec'in patentsiz olduğu anlamına gelmez.
+
+- Görsel: PNG, JPG/JPEG/JFIF, GIF, WebP, AVIF, SVG, BMP/DIB, ICO,
+  PPM/PGM/PBM, XBM/XPM, TGA, TIFF açık veya patent süresi dolmuş
+  biçimlerdir. HEIC/HEIF (HEVC), JP2/J2K, DDS ve PSD yalnızca
+  destekleniyorsa okunur; codec pakete gömülmez.
+- Ses/video: FLAC, OGG/OGA, OPUS, OGV, WEBM, MKV/MKA, WAV, AIFF,
+  MIDI, WavPack açıktır; MP3 patent programı 2017'de sona ermiştir.
+  MP4, M4A, M4V, MOV, 3GP, MPG, TS gibi kapların içindeki H.264,
+  HEVC ve AAC codec'leri patent havuzlarına tabi olabilir. Kapalı
+  biçimler yalnızca kaynak olarak, kullanıcının FFmpeg'i ile okunur.
+- Belge: PDF (ISO 32000; gerekli patentler için ücretsiz lisans),
+  DOCX/XLSX/PPTX (Office Open XML; Microsoft Open Specification
+  Promise), DOC/XLS/PPT (aynı taahhüt), ODT/ODS/ODP (OpenDocument),
+  RTF. PAGES, NUMBERS ve KEY kapalı biçimlerdir; yalnızca
+  kullanıcının LibreOffice'i destekliyorsa okunur, yazılmaz.
+- E-kitap/arşiv: EPUB ve FB2 açık, CBZ ZIP tabanlıdır. MOBI, AZW ve
+  AZW3 kapalı biçimlerdir; dönüşüm kullanıcının Calibre'si ile
+  yapılır. ZIP, TAR, GZ, BZ2, XZ açıktır; 7Z ve RAR için yukarıdaki
+  7-Zip notuna bakılır. B64/BASE64 ve HEX kodlamadır.
+- Metin/veri uzantıları düz metin veya açık standarttır; içeriğin
+  telifi, özellikle kod dosyalarında, sahibine aittir.
+
+======================================================================
+F. MARKALAR VE TOPLAM GÖRÜNÜM
+======================================================================
+
+Bu program bağımsızdır; telefon, işletim sistemi veya platform marka
+sahipleriyle bağlantılı değildir ve onlar tarafından onaylanmaz.
+Windows, Microsoft'un markasıdır; PC Araçları Microsoft ile bağlantılı
+değildir, Windows adı yalnızca tanımlayıcı olarak kullanılır ve
+Windows/pencere logosu kullanılmaz.
+Tanıtımda başka bir ürünle benzetme yapılmaz, başka markaların
+logoları kullanılmaz. Telefon çerçevesi, ana ekran, alt kısayol
+çubuğu, üst bilgi çubuğu, ana ekrana dönüş çizgisi ve uygulama
+simgelerinin toplam görünümünde bu projeye özgü farklar (kodla çizilen
+ve duvar kâğıdına uyarlanan simgeler, Ugur AI imzası, üst sürükleme
+hapı, Türkçe uygulama adları, kendi duvar kâğıdı adları) korunur ve
+artırılır. Ayrıntı: Licenses/17-Markalar-ve-toplam-gorunum.txt
+
+======================================================================
+G. PAKETTE BULUNANLAR VE DAĞITIM
+======================================================================
+
+Ugur AI'ın kendi kodu GNU GPL sürüm 3 veya sonrası (GPL-3.0-or-later)
+altındadır; tam metin LICENSE dosyasındadır. Kaynak kodu, programın
+yayınlandığı GitHub deposunda bulunur.
+
+Portable exe'ye (PyInstaller onefile) gömülen bileşenler:
+- Python 3.12.10 standart kütüphanesi (PSF License)
+- PySide6 / Qt / shiboken6 6.12.1: QtCore, QtGui, QtWidgets,
+  QtMultimedia, QtMultimediaWidgets, QtPdf, QtSvg, QtNetwork, QtOpenGL
+  ve QtQml/QtQuick/QtVirtualKeyboard (QtVirtualKeyboard eklentisinin
+  bağımlılığı olarak); eklentiler: platforms, styles, imageformats,
+  iconengines, multimedia, networkinformation, tls, generic,
+  platforminputcontexts; Qt çeviri dosyaları (.qm)
+- Qt Multimedia ile gelen FFmpeg 9.0.2 kütüphaneleri: avcodec-63,
+  avformat-63, avutil-61 (LGPLv2.1+). swresample-7 ve swscale-10 de
+  Qt ile gelir; paket içeriği değişirse bu liste güncellenir.
+- Pillow 13.0.0 (HPND/MIT-CMU)
+- psutil 7.2.2 (BSD 3-Clause)
+- keyring 25.7.0, jaraco.classes 3.4.0, jaraco.context 6.1.2,
+  jaraco.functools 4.6.0 (MIT), pywin32-ctypes 0.2.3 (BSD 3-Clause)
+- requests 2.34.2 (Apache-2.0), urllib3 2.8.1 (MIT),
+  certifi 2026.11.20 (MPL-2.0), charset-normalizer 3.5.3 (MIT),
+  idna 3.22 (BSD 3-Clause)
+- Microsoft Visual C++ çalışma zamanı DLL'leri (VCRUNTIME140,
+  MSVCP140) ve OpenSSL (libssl-3, libcrypto-3; Python ssl modülü için)
+
+Pakete gömülmeyenler: ffmpeg.exe, LibreOffice, Calibre, 7-Zip, Rufus,
+WinUtil, sqlcipher3/pysqlcipher3, QtWebEngine.
+
+Dağıtımda uyulması gerekenler:
+- İkili paketi dağıtan kişi, GPL-3.0-or-later gereği kaynak kodu ve
+  LICENSE dosyasını aynı sürüm sayfasında sunar.
+- LGPLv3/LGPLv2.1 kapsamındaki Qt, PySide6, shiboken6 ve FFmpeg
+  bileşenlerinin tam karşılık gelen kaynak kodu (Qt 6.12.1 kaynak
+  arşivi ve Qt'nin kullandığı FFmpeg 9.0.2 kaynağı dahil) aynı sürüm
+  sayfasında sunulmalı veya yazılı teklif verilmelidir. Genel bir
+  indirme sayfasına bağlantı tek başına yeterli sayılmaz.
+- Tam lisans metinleri (GPL-3.0.txt, LGPL-3.0.txt, LGPL-2.1.txt,
+  Apache-2.0.txt, MPL-2.0.txt) ve Qt 6.12 üçüncü taraf bildirimleri
+  (Licenses/installed-files/Qt-6.12.1) pakette ve depoda kalır.
+- Exe'nin imzalanması güven verir ama lisans yükümlülüklerinin yerine
+  geçmez.

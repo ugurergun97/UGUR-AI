@@ -1,0 +1,82 @@
+UGUR AI — TERMS OF SERVICE
+Version 1.0.0 · Document version 2026.12.27-3
+
+1. Scope and license
+Ugur AI (the "Program") is licensed under the GNU General Public License
+version 3 or later (GPL-3.0-or-later); the full text is in the LICENSE
+file. Under section 9 of GPLv3 you do not need to accept these terms in
+order to run, copy, modify or distribute the Program. These terms do not
+limit and add no conditions to your rights under GPL-3.0-or-later. The
+confirmation on the first-run screen only records that these information
+texts were read.
+
+2. Source code and redistribution
+The source code is available on the GitHub page where the Program is
+published. GPL-3.0-or-later grants the rights to obtain, study, modify
+and redistribute the source code. Anyone distributing copies of the
+Program must comply with the GPL terms and the third-party notices.
+
+3. Third-party components
+The Program contains third-party components such as Python,
+PySide6/Qt/shiboken6, the FFmpeg libraries that ship with Qt Multimedia,
+Pillow, psutil, keyring and requests. Those components are subject to
+their own licenses; the notices are in the THIRD_PARTY_NOTICES file and
+on the Settings > Licenses and Copyrights page. Their own licenses, not
+these terms, apply to those components.
+
+4. Independence
+The Program is an independent project. It is not affiliated with, and is
+not supported or endorsed by, any phone manufacturer, operating system
+provider, application platform or any other trademark owner named here.
+The Program was created by Uğur ERGÜN together with Meta AI (an AI
+assistant by Meta Platforms, Inc.): a large part of the code and the
+documents was produced with Meta AI's help. Meta Platforms, Inc. is not
+affiliated with the Program and does not support or endorse it.
+Third-party names are used only for identification.
+
+5. Nature of the Program
+The Program is a desktop application that presents a phone-shaped
+interface. It does not place real calls over a carrier network and does
+not send real SMS. Cloud relay in Messages is off by default. The Mail
+application connects to the user's own IMAP/SMTP accounts.
+
+6. External tools and system changes
+PC Tools offers operations such as updating with winget, tuning with
+WinUtil and preparing a bootable USB with Rufus. These tools are not
+distributed with the Program; if you approve, they are downloaded from
+the official source. These operations may change system settings or
+erase data on the selected drive. Making backups and reading the
+confirmation screens is the user's responsibility.
+
+7. User content
+The rights to photos, music, videos, documents, notes and stream
+addresses added by the user belong to the user. The user must only use
+content they have the rights to. The Program does not bypass passwords,
+DRM or copy protection.
+
+8. Disclaimer of warranty
+The Program is provided "as is", without any express or implied
+warranty. To the extent permitted by applicable law under
+GPL-3.0-or-later, the warranties of merchantability, fitness for a
+particular purpose and non-infringement are excluded.
+
+9. Limitation of liability
+To the maximum extent permitted by applicable law, the developer cannot
+be held liable for damages arising from use of the Program, including
+data loss, system failure, loss of business and indirect damages. This
+limitation does not remove the liability required by the GPL terms or by
+mandatory rules of law.
+
+10. Changes
+The Program and these terms may be updated. The current text is
+available on the page where the Program is published and on the
+Settings > Licenses and Copyrights page.
+
+11. Governing law
+This information text is governed by the laws of the Republic of Türkiye.
+Rights arising from consumer legislation and from GPL-3.0-or-later are
+reserved.
+
+12. Contact
+For questions, use the contact channel on the page where the Program is
+published.

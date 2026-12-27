@@ -1,0 +1,14 @@
+requests 2.34.2 and its dependencies (embedded in the package)
+Use: HTTP request to the configured server only if the closed cloud
+message relay is enabled. It does not run in the default configuration.
+Licenses:
+- requests 2.34.2: Apache License 2.0. Full text:
+  Licenses/Apache-2.0.txt. https://requests.readthedocs.io/
+- urllib3 2.8.1: MIT.
+- certifi 2026.11.20: Mozilla Public License 2.0 (MPL-2.0). Full text:
+  Licenses/MPL-2.0.txt.
+- charset-normalizer 3.5.3: MIT.
+- idna 3.22: BSD 3-Clause.
+Distribution note: Copyright and license notices are preserved; the
+license files of the installed packages (including the requests LICENSE
+and NOTICE) are copied under Licenses/installed.

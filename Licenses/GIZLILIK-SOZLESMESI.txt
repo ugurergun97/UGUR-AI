@@ -1,0 +1,54 @@
+UGUR AI — GİZLİLİK SÖZLEŞMESİ
+Sürüm 1.0.0 · Belge sürümü 2026.12.27-3
+
+1. Özet
+Program verilerinizi kendi bilgisayarınızda tutar. Analitik, reklam,
+izleme ve telemetri yoktur. Hiçbir veri geliştiriciye gönderilmez.
+
+2. Cihazda saklanan veriler
+%APPDATA%\Ugur AI klasöründe: ayarlar, arkadaş listesi, mesajlar, notlar
+ve not medyası, fotoğraflar, eğlence kitaplığı, hava durumu konumları,
+posta hesap kayıtları ve posta önbelleği, ilk açılış onay kaydı
+(ilk_acilis_durumu.json) ve lisans belgeleri. Bu klasörü silmek bu
+verileri kaldırır.
+
+3. Kimlik bilgileri
+Posta şifreleri dosyaya yazılmaz; Windows Credential Manager içinde
+saklanır. Program şifreleri loglara veya ayar dosyalarına yazmaz.
+
+4. Cihazdan çıkan veriler
+Yalnızca kullandığınız özelliğe bağlı olarak:
+- Hava durumu: Program açılışta ve açık kaldığı sürece yaklaşık
+  10 dakikada bir, seçili konum (varsayılan: Ankara) için Open-Meteo'ya
+  istekte bulunur; Hava Durumu uygulamasını açmanız gerekmez. Konum
+  arama metni ve koordinatlar Open-Meteo'ya gider.
+- Mail: yalnızca sizin tanımladığınız IMAP/SMTP sunucusuna bağlanılır.
+- Eğlence: yalnızca sizin eklediğiniz yayın adreslerine bağlanılır.
+- PC Araçları: onay verirseniz WinUtil ve Rufus resmi kaynaktan indirilir;
+  winget ve sürücü sayfaları ilgili sağlayıcıya bağlanır.
+- Bulut mesaj aktarımı kapalıdır; açarsanız yapılandırdığınız sunucuya
+  bağlanılır.
+Dönüştürücü dosyaları çevrimiçi servise göndermez.
+
+5. Çerez ve izleme
+Program çerez, parmak izi veya reklam kimliği kullanmaz. Gömülü tarayıcı
+ve üçüncü taraf ölçüm aracı yoktur.
+
+6. Çocukların verileri
+Program 13 yaş altı çocuklara yönelik değildir ve bilerek veri toplamaz.
+
+7. Haklarınız
+KVKK ve GDPR kapsamında verilerinize erişme, düzeltme ve silme hakkınız
+vardır. Veriler cihazınızda olduğu için bu hakları doğrudan klasörü açarak
+veya silerek kullanırsınız. Geliştiriciye gönderilmiş bir veri yoktur.
+
+8. Saklama
+Veriler siz silene veya Programı kaldırana kadar cihazda kalır.
+
+9. Güvenlik
+Posta bağlantılarında TLS ve sertifika doğrulaması zorunludur. Dosya
+sistemi güvenliği işletim sisteminin sorumluluğundadır.
+
+10. Değişiklikler ve iletişim
+Güncel metin Programın yayınlandığı sayfada ve Ayarlar > Lisans ve
+Telifler sayfasında bulunur.

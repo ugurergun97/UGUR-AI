@@ -1,0 +1,11 @@
+Qt Multimedia ile gelen FFmpeg kütüphaneleri
+Kullanım: Oynatma ve metadata; avcodec-63.dll, avformat-63.dll,
+avutil-61.dll, swresample-7.dll, swscale-10.dll.
+Lisans: LGPLv2.1 veya sonrası; BSD bileşenleri içerebilir.
+Paketleme notu: FFmpeg 9.0.2 (n9.0.2), Qt Multimedia ile gelen.
+Kaynak: https://ffmpeg.org/legal.html
+Dağıtım notu: Harici ffmpeg.exe pakete gömülmez; ancak Qt ile gelen
+kütüphaneler pakette bulunur. LGPL-2.1 tam metni
+Licenses/LGPL-2.1.txt içindedir; karşılık gelen FFmpeg kaynak kodu
+dağıtıcı tarafından sunulmalıdır. Codec patentleri ayrıca
+değerlendirilir.

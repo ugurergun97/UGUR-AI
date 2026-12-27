@@ -1,0 +1,39 @@
+Trademarks and overall look
+
+Independence: Ugur AI is an independent project. It is not affiliated
+with the owners of phone, operating system or application platform
+trademarks, or with the other companies named in these documents, and is
+not supported or endorsed by them. All trademarks belong to their
+owners. Third-party names are used only descriptively: to indicate the
+file format that is opened, the external tool that is run or the service
+that is contacted.
+Windows is a trademark of Microsoft; PC Tools is not affiliated with
+Microsoft, and the name Windows is used only descriptively in the form
+"for Windows".
+Meta AI is a product of Meta Platforms, Inc. It is named here only to
+disclose that it was used to help create this program; Meta Platforms,
+Inc. is not affiliated with this program and does not endorse it.
+
+Promotion rule:
+- In the README, release notes and promotion no comparison is made with
+  another phone, operating system or platform.
+- In screenshots no logos of other brands (including the Windows/window
+  logo), badges or marketing language giving the impression of another
+  product are used; the Ugur AI name stays visible.
+
+Overall look rule:
+The phone frame, home screen, bottom shortcut bar, status bar,
+home-return line and application icons can each be functional elements;
+the risk comes from the overall look reminding people of a specific
+product. For this reason the distinctive differences are kept and
+increased:
+- Icons drawn in code and adapted to the wallpaper tone.
+- Wallpapers generated in code that carry their own names.
+- The top drag pill and the Ugur AI signature at the bottom.
+- Turkish application names and an application set specific to this
+  project (Converter, Entertainment, PC Tools and so on).
+- Behavior specific to this project in measurements and animations.
+
+This document is a record and a working rule; it does not remove visual
+similarity by itself. If the overall look gets too close to a product,
+the solution is not a document but increasing the design difference.

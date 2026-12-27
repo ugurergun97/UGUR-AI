@@ -1,0 +1,11 @@
+keyring 25.7.0 ve bağımlılıkları (pakete gömülüdür)
+Kullanım: Mail uygulama şifresi ve şifreli veritabanı anahtarını
+Windows Credential Manager içinde saklamak. Şifre dosyaya, ayarlara
+veya log'a yazılmaz.
+Lisans: MIT.
+Kaynak: https://github.com/jaraco/keyring
+Bağımlılıklar: jaraco.classes 3.4.0, jaraco.context 6.1.2,
+jaraco.functools 4.6.0 (MIT) ve pywin32-ctypes 0.2.3
+(BSD 3-Clause).
+Dağıtım notu: Her bağımlılığın lisans dosyası Licenses/installed
+altına kopyalanır ve bildirimleri korunur.

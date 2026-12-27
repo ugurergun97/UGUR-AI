@@ -1,0 +1,28 @@
+File formats and codecs
+Writing extension names is descriptive use. A format being free to open
+does not mean the codec is patent-free.
+
+Images: PNG, JPG/JPEG/JFIF, GIF, WebP, AVIF, SVG, BMP/DIB, ICO,
+PPM/PGM/PBM, XBM/XPM, TGA, TIFF are open or their patents have expired.
+HEIC/HEIF, JP2/J2K, DDS, PSD are read only if supported.
+
+Audio/video: FLAC, OGG/OGA, OPUS, OGV, WEBM, MKV/MKA, WAV, AIFF, MIDI,
+WavPack are open; the MP3 patent program ended in 2017. H.264, HEVC and
+AAC in MP4, M4A, M4V, MOV, 3GP, MPG, TS containers may be subject to
+patent pools. Closed formats are read only as sources with the user's
+FFmpeg; no codec is distributed.
+
+Documents: PDF is the ISO 32000 standard and a free license has been
+given for the necessary patents. DOCX/XLSX/PPTX are the Office Open XML
+standard; together with DOC/XLS/PPT they are covered by the Microsoft
+Open Specification Promise. ODT/ODS/ODP are the OpenDocument standard.
+PAGES, NUMBERS and KEY are closed formats; they are read only if the
+user's LibreOffice supports them, never written.
+
+E-books/archives: EPUB and FB2 are open, CBZ is ZIP-based. MOBI, AZW and
+AZW3 are closed formats; conversion is done with the user's Calibre and
+DRM is not removed. ZIP, TAR, GZ, BZ2, XZ are open. For 7Z and RAR see
+12-Converter-external-tools.txt.
+
+Text/data: Plain text or open standards; the copyright in the content
+belongs to its owner.

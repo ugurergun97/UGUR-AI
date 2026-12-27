@@ -1,0 +1,20 @@
+Ugur AI - own code
+Version: 1.0.0
+Copyright: Copyright (c) 2026 Uğur ERGÜN
+License: GNU General Public License version 3 or later
+(SPDX: GPL-3.0-or-later). Full text: the LICENSE file.
+Source code: The GitHub repository where the program is published.
+Creation: Created by Uğur ERGÜN together with Meta AI (an AI assistant by
+Meta Platforms, Inc.) in a kind of joint effort; a large part of the code
+was produced with Meta AI's help. Meta Platforms, Inc. is not affiliated
+with this project and does not support it. The copyright status of AI
+output varies by country; the license is granted to the extent of the
+rights held by Uğur ERGÜN.
+Distribution note:
+- Under GPL-3.0-or-later, the person distributing binary copies of the
+  Program provides the complete corresponding source code on the same
+  release page or makes a written offer.
+- The application icon was drawn originally for this project; it
+  contains no external icon set, stock image or brand logo.
+- Third-party components are outside the scope of this license; they are
+  subject to their own licenses (see THIRD_PARTY_NOTICES).

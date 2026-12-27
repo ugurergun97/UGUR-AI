@@ -1,0 +1,8 @@
+Python
+Kullanım: Dil ve standart kütüphane.
+Lisans: Python Software Foundation License (PSF).
+Kaynak: https://docs.python.org/3/license.html
+Dağıtım notu: Telif ve lisans bildirimi korunur. Kurulu Python'un
+LICENSE dosyası bulunursa Licenses/installed altına kopyalanır.
+Paketlenen Python sürümü Licenses/00-RUNTIME-INVENTORY.txt içine
+yazılır; sürüm değişirse bu kayıt da değişir.

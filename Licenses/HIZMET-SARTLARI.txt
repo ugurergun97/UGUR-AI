@@ -1,0 +1,78 @@
+UGUR AI — HİZMET ŞARTLARI
+Sürüm 1.0.0 · Belge sürümü 2026.12.27-3
+
+1. Kapsam ve lisans
+Ugur AI ("Program"), GNU Genel Kamu Lisansı sürüm 3 veya sonrası
+(GPL-3.0-or-later) altında lisanslanır; tam metin LICENSE dosyasındadır.
+GPLv3'ün 9. maddesi uyarınca Programı çalıştırmak, kopyalamak,
+değiştirmek veya dağıtmak için bu şartları kabul etmeniz gerekmez. Bu
+şartlar GPL-3.0-or-later kapsamındaki haklarınızı sınırlamaz ve bu
+haklara ek koşul getirmez. İlk açılış ekranındaki onay yalnızca bu
+bilgilendirme metinlerinin okunduğunu gösterir.
+
+2. Kaynak kodu ve yeniden dağıtım
+Kaynak kodu, Programın yayınlandığı GitHub sayfasında bulunur.
+GPL-3.0-or-later; kaynak kodu alma, inceleme, değiştirme ve yeniden
+dağıtma haklarını verir. Programın kopyalarını dağıtan kişi, GPL
+şartlarına ve üçüncü taraf bildirimlerine uymakla yükümlüdür.
+
+3. Üçüncü taraf bileşenler
+Program; Python, PySide6/Qt/shiboken6, Qt Multimedia ile gelen FFmpeg
+kütüphaneleri, Pillow, psutil, keyring ve requests gibi üçüncü taraf
+bileşenler içerir. Bu bileşenler kendi lisanslarına tabidir; bildirimler
+THIRD_PARTY_NOTICES dosyasında ve Ayarlar > Lisans ve Telifler sayfasında
+yer alır. Bu bileşenler için bu şartlar değil, kendi lisansları geçerlidir.
+
+4. Bağımsızlık
+Program bağımsız bir projedir. Herhangi bir telefon üreticisi, işletim
+sistemi sağlayıcısı, uygulama platformu veya adı geçen başka bir marka
+sahibiyle bağlantılı değildir; onlar tarafından desteklenmez ve
+onaylanmaz. Üçüncü taraf adları yalnızca tanımlayıcı amaçla kullanılır.
+Program, Uğur ERGÜN tarafından Meta AI (Meta Platforms, Inc.'in yapay
+zekâ asistanı) ile birlikte oluşturulmuştur; kodun ve belgelerin
+önemli bir bölümü Meta AI'ın yardımıyla üretilmiştir. Meta Platforms,
+Inc. Programla bağlantılı değildir, onu desteklemez ve onaylamaz.
+
+5. Programın niteliği
+Program bir masaüstü uygulamasıdır ve telefon biçimli bir arayüz sunar.
+Operatör şebekesi üzerinden gerçek arama yapmaz, gerçek SMS göndermez.
+Mesajlarda bulut aktarımı varsayılan olarak kapalıdır. Mail uygulaması
+Kullanıcının kendi IMAP/SMTP hesaplarına bağlanır.
+
+6. Harici araçlar ve sistem değişiklikleri
+PC Araçları; winget ile güncelleme, WinUtil ile hızlandırma ve Rufus ile
+önyüklenebilir USB hazırlama gibi işlemler sunar. Bu araçlar Programla
+birlikte dağıtılmaz; onay verirseniz resmi kaynaktan indirilir. Bu
+işlemler sistem ayarlarını değiştirebilir veya seçili sürücüdeki verileri
+silebilir. Yedek almak ve onay ekranlarını okumak Kullanıcının
+sorumluluğundadır.
+
+7. Kullanıcı içeriği
+Kullanıcının eklediği fotoğraf, müzik, video, belge, not ve yayın
+adreslerinin hakları Kullanıcıya aittir. Kullanıcı yalnızca hakkına sahip
+olduğu içeriği kullanmalıdır. Program şifre, DRM ve kopya korumasını
+aşmaz.
+
+8. Garanti reddi
+Program "olduğu gibi" sunulur; açık veya örtülü hiçbir garanti verilmez.
+GPL-3.0-or-later kapsamında yürürlükteki hukukun izin verdiği ölçüde
+satılabilirlik, belirli bir amaca uygunluk ve ihlal etmeme garantileri
+hariç tutulur.
+
+9. Sorumluluğun sınırlandırılması
+Yürürlükteki hukukun izin verdiği azami ölçüde; veri kaybı, sistem arızası,
+iş kaybı ve dolaylı zararlar dahil olmak üzere Programın kullanımından
+doğan zararlardan geliştirici sorumlu tutulamaz. Bu sınırlama, GPL
+şartlarının ve emredici hukuk kurallarının öngördüğü sorumluluğu ortadan
+kaldırmaz.
+
+10. Değişiklikler
+Program ve bu şartlar güncellenebilir. Güncel metin Programın yayınlandığı
+sayfada ve Ayarlar > Lisans ve Telifler sayfasında bulunur.
+
+11. Uygulanacak hukuk
+Bu bilgilendirme metnine Türkiye Cumhuriyeti hukuku uygulanır. Tüketici
+mevzuatından ve GPL-3.0-or-later'dan doğan haklar saklıdır.
+
+12. İletişim
+Sorular için Programın yayınlandığı sayfadaki iletişim kanalı kullanılır.

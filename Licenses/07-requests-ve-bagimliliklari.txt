@@ -1,0 +1,15 @@
+requests 2.34.2 ve bağımlılıkları (pakete gömülüdür)
+Kullanım: Yalnızca kapalı bulut mesaj aktarımı etkinleştirilirse
+yapılandırılan sunucuya HTTP isteği. Varsayılan yapılandırmada
+çalışmaz.
+Lisanslar:
+- requests 2.34.2: Apache License 2.0. Tam metin:
+  Licenses/Apache-2.0.txt. https://requests.readthedocs.io/
+- urllib3 2.8.1: MIT.
+- certifi 2026.11.20: Mozilla Public License 2.0 (MPL-2.0). Tam
+  metin: Licenses/MPL-2.0.txt.
+- charset-normalizer 3.5.3: MIT.
+- idna 3.22: BSD 3-Clause.
+Dağıtım notu: Telif ve lisans bildirimleri korunur; kurulu
+paketlerin lisans dosyaları (requests LICENSE ve NOTICE dahil)
+Licenses/installed altına kopyalanır.

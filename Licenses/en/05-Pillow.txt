@@ -1,0 +1,13 @@
+Pillow 13.0.0 (embedded in the package)
+Use: Image reading/writing, GIF frames, EXIF, filters.
+License: HPND (MIT-CMU).
+Copyright: The Python Imaging Library (PIL) Copyright (c) 1997-2011 by
+Secret Labs AB; Copyright (c) 1995-2011 by Fredrik Lundh; Pillow
+Copyright (c) Alex Clark and contributors.
+Summary of permission: Use, copying, modification and distribution are
+free, provided that the copyright notice is kept in all copies; the
+software is provided without warranty.
+Source: https://python-pillow.org/
+Distribution note: The Pillow wheel contains its own imaging libraries.
+The license file of the installed package is copied under
+Licenses/installed.

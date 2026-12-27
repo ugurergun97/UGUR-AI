@@ -1,0 +1,20 @@
+Ugur AI — kendi kodu
+Sürüm: 1.0.0
+Telif: Copyright (c) 2026 Uğur ERGÜN
+Lisans: GNU Genel Kamu Lisansı sürüm 3 veya sonrası
+(SPDX: GPL-3.0-or-later). Tam metin: LICENSE dosyası.
+Kaynak kodu: Programın yayınlandığı GitHub deposu.
+Yapım: Uğur ERGÜN, Meta AI (Meta Platforms, Inc.'in yapay zekâ
+asistanı) ile ortak çalışarak oluşturmuştur; kodun önemli bir bölümü
+Meta AI'ın yardımıyla üretilmiştir. Meta Platforms, Inc. bu projeyle
+bağlantılı değildir ve projeyi desteklemez. Yapay zekâ çıktılarının
+telif durumu ülkelere göre değişebilir; lisans, Uğur ERGÜN'ün sahip
+olduğu haklar ölçüsünde verilir.
+Dağıtım notu:
+- GPL-3.0-or-later gereği, Programın ikili kopyalarını dağıtan kişi
+  tam karşılık gelen kaynak kodu aynı sürüm sayfasında sunar veya
+  yazılı teklif verir.
+- Uygulama ikonu bu proje için özgün olarak çizilmiştir; harici simge
+  seti, stok görsel veya marka logosu içermez.
+- Üçüncü taraf bileşenler bu lisansın kapsamı dışındadır; kendi
+  lisanslarına tabidir (bkz. THIRD_PARTY_NOTICES).
