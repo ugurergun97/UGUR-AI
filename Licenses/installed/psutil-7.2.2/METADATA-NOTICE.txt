@@ -1,0 +1,6 @@
+Paket: psutil
+Sürüm: 7.2.2
+License: BSD-3-Clause
+Home-page: https://github.com/giampaolo/psutil
+Author: Giampaolo Rodola
+Not: Bu kayıt kurulu paketin metadata bilgisidir; lisans dosyaları aynı klasöre kopyalanır.

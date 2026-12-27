@@ -1,0 +1,12 @@
+Paket: Pillow
+Sürüm: 13.0.0
+License-Expression: MIT-CMU
+Project-URL: Release notes, https://pillow.readthedocs.io/en/stable/releasenotes/index.html
+Project-URL: Changelog, https://github.com/python-pillow/Pillow/releases
+Project-URL: Documentation, https://pillow.readthedocs.io
+Project-URL: Funding, https://tidelift.com/lifter/search/pypi/pillow
+Project-URL: Homepage, https://python-pillow.org
+Project-URL: Mastodon, https://fosstodon.org/@pillow
+Project-URL: Security, https://pillow.readthedocs.io/en/stable/handbook/security.html
+Project-URL: Source, https://github.com/python-pillow/Pillow
+Not: Bu kayıt kurulu paketin metadata bilgisidir; lisans dosyaları aynı klasöre kopyalanır.

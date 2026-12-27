@@ -1,0 +1,7 @@
+Paket: requests
+Sürüm: 2.34.2
+License: Apache-2.0
+Project-URL: Documentation, https://requests.readthedocs.io
+Project-URL: Source, https://github.com/psf/requests
+Classifier: License :: OSI Approved :: Apache Software License
+Not: Bu kayıt kurulu paketin metadata bilgisidir; lisans dosyaları aynı klasöre kopyalanır.

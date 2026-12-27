@@ -1,0 +1,8 @@
+Paket: charset-normalizer
+Sürüm: 3.5.3
+License: MIT
+Project-URL: Changelog, https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md
+Project-URL: Documentation, https://charset-normalizer.readthedocs.io/
+Project-URL: Code, https://github.com/jawah/charset_normalizer
+Project-URL: Issue tracker, https://github.com/jawah/charset_normalizer/issues
+Not: Bu kayıt kurulu paketin metadata bilgisidir; lisans dosyaları aynı klasöre kopyalanır.

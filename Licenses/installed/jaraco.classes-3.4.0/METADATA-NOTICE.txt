@@ -1,0 +1,6 @@
+Paket: jaraco.classes
+Sürüm: 3.4.0
+Home-page: https://github.com/jaraco/jaraco.classes
+Author: Jason R. Coombs
+Classifier: License :: OSI Approved :: MIT License
+Not: Bu kayıt kurulu paketin metadata bilgisidir; lisans dosyaları aynı klasöre kopyalanır.

@@ -1,0 +1,5 @@
+Paket: jaraco.context
+Sürüm: 6.1.2
+License-Expression: MIT
+Project-URL: Source, https://github.com/jaraco/jaraco.context
+Not: Bu kayıt kurulu paketin metadata bilgisidir; lisans dosyaları aynı klasöre kopyalanır.

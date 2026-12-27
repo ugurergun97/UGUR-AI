@@ -1,0 +1,6 @@
+Paket: pywin32-ctypes
+Sürüm: 0.2.3
+License: BSD-3-Clause
+Home-page: https://github.com/enthought/pywin32-ctypes
+Author: Enthought Inc.
+Not: Bu kayıt kurulu paketin metadata bilgisidir; lisans dosyaları aynı klasöre kopyalanır.

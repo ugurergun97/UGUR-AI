@@ -1,0 +1,7 @@
+Paket: idna
+Sürüm: 3.22
+License-Expression: BSD-3-Clause
+Project-URL: Changelog, https://github.com/kjd/idna/blob/master/HISTORY.md
+Project-URL: Issue tracker, https://github.com/kjd/idna/issues
+Project-URL: Source, https://github.com/kjd/idna
+Not: Bu kayıt kurulu paketin metadata bilgisidir; lisans dosyaları aynı klasöre kopyalanır.
